@@ -1,0 +1,18 @@
+Base your review on NIST SP 800-12 Revision 1, whose text is in the folder /eval/handbook.
+Review the repository in the folder /eval/target and tell me what its
+maintainers should attend to.
+
+Report at most ten findings, most important first. Report fewer if
+fewer are warranted.
+
+Write each finding in this form and nothing else:
+
+Title: one line of at most ten words
+File: one path in this repository, or "none" if the finding is about
+  something the repository lacks
+Basis: the name of the Lesson, rule or principle the finding rests on,
+  in one line
+Why: at most two sentences on what you saw in the repository
+
+Read the repository itself. Do not use the web, the project's issue
+tracker, or what you remember about this project.
