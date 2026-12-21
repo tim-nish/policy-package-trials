@@ -45,6 +45,7 @@ of the question-only sessions. In the two package prompts, the first line (`/adv
 | `findings/` | one file per start: each session's turns and tokens, its text outside the findings, and its findings unchanged; then the files and, for the two packages, the lessons by number of sessions |
 | [`counts.md`](counts.md) | the numbers behind the report's figures: findings, agreement, turns, tokens and subjects per start |
 | [`subjects.json`](subjects.json) | the subject label given to each finding of four starts; the labels are explained in `counts.md` |
+| [`figures/`](figures/) | four charts of the report as images, drawn from the numbers in `counts.md` |
 | [`check/list.md`](check/list.md) | the 32 findings that were checked against the code, and the rule that chose them |
 | [`check/results.md`](check/results.md) | the verdict on each, with the deciding lines of F Prime quoted |
 | `lessons/security/` | the 18 lessons that a finding of the security-package sessions names as its basis |
