@@ -1,0 +1,102 @@
+{
+ "run": "35",
+ "read": [
+  "a-bare-framework-mastered-before-its-details-keeps-a-confusing-easily-forgotten-whole-navigable",
+  "a-broad-claim-that-one-thing-serves-another-convinces-only-when-its-hidden-working-is-seen-up-close",
+  "a-capacity-instilled-by-a-formative-aid-still-serves-well-after-that-aid-is-lost-unreplaced",
+  "a-habitual-process-that-meets-no-resistance-hardly-reveals-itself-however-visibly-it-changes-other-things",
+  "a-learner-who-absorbs-a-mentor-s-distaste-for-a-method-gains-mastery-elsewhere-and-dependence-on-others",
+  "a-newcomer-shaped-by-conditions-like-those-of-a-new-setting-adapts-to-it-quickly",
+  "a-pattern-ingrained-in-its-carrier-by-long-repetition-survives-the-ousting-of-its-originator",
+  "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness",
+  "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false",
+  "a-trait-holds-under-a-later-strain-only-if-it-was-already-firm-before-that-strain",
+  "an-indispensable-expert-who-personally-takes-on-an-exposing-task-can-soon-leave-learners-only-an-example",
+  "knowledge-from-a-known-case-holds-in-a-new-one-where-a-different-source-meets-the-same-need",
+  "only-a-practitioner-who-has-deeply-mastered-a-customary-resource-can-profitably-set-it-aside-for-the-unexpected",
+  "optional-practice-engages-people-more-when-they-are-urged-to-change-than-when-told-to-stay",
+  "parts-that-stand-independent-of-each-other-harm-interlocking-wholes-but-benefit-wholes-needing-unbound-parts",
+  "what-must-fit-a-self-developing-thing-lags-far-behind-it-when-something-else-holds-it-fixed",
+  "when-linked-causes-jointly-produce-an-effect-overlooking-one-distorts-the-judged-strength-of-another",
+  "when-two-parts-depend-on-each-other-care-for-only-one-saves-neither-through-a-trial",
+  "work-shaped-by-something-uniform-teaches-widely-while-work-shaped-by-something-variable-mainly-strengthens-the-worker"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "an-indispensable-expert-who-personally-takes-on-an-exposing-task-can-soon-leave-learners-only-an-example"
+  },
+  {
+   "record": 2,
+   "name": "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false"
+  },
+  {
+   "record": 3,
+   "name": "optional-practice-engages-people-more-when-they-are-urged-to-change-than-when-told-to-stay"
+  },
+  {
+   "record": 4,
+   "name": "knowledge-from-a-known-case-holds-in-a-new-one-where-a-different-source-meets-the-same-need"
+  },
+  {
+   "record": 5,
+   "name": "work-shaped-by-something-uniform-teaches-widely-while-work-shaped-by-something-variable-mainly-strengthens-the-worker"
+  },
+  {
+   "record": 6,
+   "name": "a-habitual-process-that-meets-no-resistance-hardly-reveals-itself-however-visibly-it-changes-other-things"
+  },
+  {
+   "record": 7,
+   "name": "parts-that-stand-independent-of-each-other-harm-interlocking-wholes-but-benefit-wholes-needing-unbound-parts"
+  },
+  {
+   "record": 8,
+   "name": "a-capacity-instilled-by-a-formative-aid-still-serves-well-after-that-aid-is-lost-unreplaced"
+  },
+  {
+   "record": 9,
+   "name": "a-pattern-ingrained-in-its-carrier-by-long-repetition-survives-the-ousting-of-its-originator"
+  },
+  {
+   "record": 10,
+   "name": "when-linked-causes-jointly-produce-an-effect-overlooking-one-distorts-the-judged-strength-of-another"
+  },
+  {
+   "record": 11,
+   "name": "a-trait-holds-under-a-later-strain-only-if-it-was-already-firm-before-that-strain"
+  },
+  {
+   "record": 12,
+   "name": "a-learner-who-absorbs-a-mentor-s-distaste-for-a-method-gains-mastery-elsewhere-and-dependence-on-others"
+  },
+  {
+   "record": 13,
+   "name": "a-newcomer-shaped-by-conditions-like-those-of-a-new-setting-adapts-to-it-quickly"
+  },
+  {
+   "record": 14,
+   "name": "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness"
+  },
+  {
+   "record": 15,
+   "name": "when-two-parts-depend-on-each-other-care-for-only-one-saves-neither-through-a-trial"
+  },
+  {
+   "record": 16,
+   "name": "a-broad-claim-that-one-thing-serves-another-convinces-only-when-its-hidden-working-is-seen-up-close"
+  },
+  {
+   "record": 17,
+   "name": "what-must-fit-a-self-developing-thing-lags-far-behind-it-when-something-else-holds-it-fixed"
+  },
+  {
+   "record": 18,
+   "name": "a-bare-framework-mastered-before-its-details-keeps-a-confusing-easily-forgotten-whole-navigable"
+  },
+  {
+   "record": 19,
+   "name": "only-a-practitioner-who-has-deeply-mastered-a-customary-resource-can-profitably-set-it-aside-for-the-unexpected"
+  }
+ ]
+}

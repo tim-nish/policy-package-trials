@@ -1,0 +1,3 @@
+# A capacity forced up in isolation serves real demands worse than one grown through purposeful activity
+
+A capacity raised by itself, apart from any engaging aim, grows only along the one dimension being pushed, however far it rises. A real trial calls on that capacity together with others: pacing, endurance, timing, composure under shifting conditions. When a capacity grows as a side effect of an activity pursued for what it achieves, it is formed under those same conditions and develops alongside the other capacities the activity requires. It arrives at a later trial already fitted to what that trial asks, while the isolated capacity arrives strong but alone.

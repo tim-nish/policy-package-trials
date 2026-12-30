@@ -1,0 +1,3 @@
+# A broad claim that one thing serves another convinces only when its hidden working is seen up close
+
+A broad view of one thing serving another is cheap to give because it shows only the two together and leaves out how the first acts on the second. That omission leaves it empty, since the same view could be offered whether or not the service were real, and so those who see it have no reason to trust it. The working itself is a chain of small steps, each bringing about the next, which can be followed only up close in a particular instance and is easily missed even there. Once someone finds that chain and others follow it through, they see how the service is done, and the broad view gains the substance it lacked and is believed.

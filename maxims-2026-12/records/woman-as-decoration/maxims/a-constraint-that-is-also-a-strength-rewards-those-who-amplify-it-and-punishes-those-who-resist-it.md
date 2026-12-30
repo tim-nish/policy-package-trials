@@ -1,0 +1,3 @@
+# A constraint that is also a strength rewards those who amplify it and punishes those who resist it
+
+A condition that limits its holder in one contest is often the source of a quality that nothing else supplies. Fighting the constraint to compete on others' terms erodes that quality, because the quality comes from the constraint itself. Yet the rivals' advantage rests on conditions the holder lacks and cannot fully acquire, so the holder loses twice. Amplifying the constraint and seeking a contest where its quality is what counts lets the holder win a prize that those without the constraint cannot claim.

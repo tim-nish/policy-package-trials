@@ -1,0 +1,3 @@
+# A capacity instilled by a formative aid still serves well after that aid is lost unreplaced
+
+When an aid shapes a lasting capacity in something else, that capacity continues to serve well after the aid is gone, even if whatever follows supplies no such aid. This is because the shaping leaves the capacity lodged in the thing shaped, so its exercise draws on what that thing now holds and no longer on the aid. The dependence runs no better the other way: having instilled the capacity gives the aid no protection, since what it produced lies outside it and does nothing to sustain it. The aid can therefore perish while its work remains whole.

@@ -1,0 +1,82 @@
+{
+ "run": "11",
+ "read": [
+  "a-better-thing-fares-no-better-than-its-otherwise-similar-counterpart-when-an-outside-factor-alone-decides",
+  "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness",
+  "a-remedy-chosen-in-haste-to-stop-a-symptom-leaves-its-source-to-produce-another",
+  "a-resource-one-did-not-make-serves-reliably-when-true-understanding-affinity-and-skilful-direction-meet",
+  "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false",
+  "a-stopping-rule-adopted-without-checking-it-against-the-purpose-can-end-an-effort-too-early",
+  "a-substitute-chosen-for-its-nearness-and-left-untested-tends-to-undermine-the-purpose-it-serves",
+  "a-thing-that-looks-equal-to-its-counterpart-falls-short-when-those-it-works-through-are-unfit",
+  "an-outcome-that-depends-on-an-irreplaceable-requirement-is-harder-to-achieve-than-one-that-accepts-substitutes",
+  "an-undertaking-based-on-an-unchecked-assumption-fails-when-an-unnoticed-flaw-blocks-its-necessary-step",
+  "parts-that-stand-independent-of-each-other-harm-interlocking-wholes-but-benefit-wholes-needing-unbound-parts",
+  "things-chosen-for-how-they-please-in-mild-conditions-mostly-fail-in-severe-ones-and-are-discarded",
+  "what-must-fit-a-self-developing-thing-lags-far-behind-it-when-something-else-holds-it-fixed",
+  "when-a-thing-breaks-with-custom-through-an-untested-novelty-only-what-has-been-tested-merits-reliance",
+  "when-two-parts-depend-on-each-other-care-for-only-one-saves-neither-through-a-trial"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "things-chosen-for-how-they-please-in-mild-conditions-mostly-fail-in-severe-ones-and-are-discarded"
+  },
+  {
+   "record": 2,
+   "name": "a-substitute-chosen-for-its-nearness-and-left-untested-tends-to-undermine-the-purpose-it-serves"
+  },
+  {
+   "record": 3,
+   "name": "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness"
+  },
+  {
+   "record": 4,
+   "name": "when-a-thing-breaks-with-custom-through-an-untested-novelty-only-what-has-been-tested-merits-reliance"
+  },
+  {
+   "record": 5,
+   "name": "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false"
+  },
+  {
+   "record": 6,
+   "name": "a-remedy-chosen-in-haste-to-stop-a-symptom-leaves-its-source-to-produce-another"
+  },
+  {
+   "record": 7,
+   "name": "parts-that-stand-independent-of-each-other-harm-interlocking-wholes-but-benefit-wholes-needing-unbound-parts"
+  },
+  {
+   "record": 8,
+   "name": "a-resource-one-did-not-make-serves-reliably-when-true-understanding-affinity-and-skilful-direction-meet"
+  },
+  {
+   "record": 9,
+   "name": "a-thing-that-looks-equal-to-its-counterpart-falls-short-when-those-it-works-through-are-unfit"
+  },
+  {
+   "record": 10,
+   "name": "an-outcome-that-depends-on-an-irreplaceable-requirement-is-harder-to-achieve-than-one-that-accepts-substitutes"
+  },
+  {
+   "record": 11,
+   "name": "a-stopping-rule-adopted-without-checking-it-against-the-purpose-can-end-an-effort-too-early"
+  },
+  {
+   "record": 12,
+   "name": "what-must-fit-a-self-developing-thing-lags-far-behind-it-when-something-else-holds-it-fixed"
+  },
+  {
+   "record": 13,
+   "name": "an-undertaking-based-on-an-unchecked-assumption-fails-when-an-unnoticed-flaw-blocks-its-necessary-step"
+  },
+  {
+   "record": 14,
+   "name": "a-better-thing-fares-no-better-than-its-otherwise-similar-counterpart-when-an-outside-factor-alone-decides"
+  },
+  {
+   "record": 15,
+   "name": "when-two-parts-depend-on-each-other-care-for-only-one-saves-neither-through-a-trial"
+  }
+ ]
+}

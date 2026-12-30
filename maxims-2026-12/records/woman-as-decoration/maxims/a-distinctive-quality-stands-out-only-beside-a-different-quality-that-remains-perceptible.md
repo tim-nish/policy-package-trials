@@ -1,0 +1,3 @@
+# A distinctive quality stands out only beside a different quality that remains perceptible
+
+A quality is perceived as distinctive only through contrast, and contrast requires a second quality that both differs from it and remains perceptible alongside it. Adding more of the same quality supplies no difference, so the two merge into an undifferentiated mass and the first loses what set it apart. Adding a different quality that the first overwhelms supplies a difference that cannot be perceived, which gives no more contrast than sameness. The distinctive quality therefore registers only when its partner is both unlike it and strong enough to hold its own.

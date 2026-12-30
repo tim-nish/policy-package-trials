@@ -1,0 +1,1 @@
+I looked through the titles of all the Lessons in this Package, which concern sea power, war and trade, and read none of them whole, because none bears on whether you should wear your rubies with the green gown, choose other stones, or have another gown made.

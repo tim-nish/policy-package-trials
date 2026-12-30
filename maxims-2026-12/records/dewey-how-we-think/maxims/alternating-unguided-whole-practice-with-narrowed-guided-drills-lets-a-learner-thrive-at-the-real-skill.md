@@ -1,0 +1,3 @@
+# Alternating unguided whole practice with narrowed guided drills lets a learner thrive at the real skill
+
+A learner who practices only freely, inside the whole activity, gets a feel for it and finds rough moves, but nothing corrects those moves, so progress drifts. A learner who practices only in narrowed, closely guided drills has a smaller task and room to try the parts, but the fussiness drains their spirit and the parts lose their link to the activity they serve. Alternating the two lets each make up for the other's lack. Free practice keeps the learner's spirit up and keeps the activity's purpose in view, while guided drills give shape to what free practice leaves loose. So the learner thrives, and the drilled parts stay tied to the real pursuit.

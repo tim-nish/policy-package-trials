@@ -1,0 +1,57 @@
+{
+ "run": "22",
+ "read": [
+  "a-single-ornament-placed-with-care-against-its-background-outweighs-many-ornaments-placed-without-thought",
+  "abundant-source-material-can-keep-a-beginner-from-seeing-a-subject-s-clear-lines-and-origins",
+  "brief-accounts-of-an-art-gain-evidence-from-digressions-that-illustrate-the-subject",
+  "buying-one-complete-outfit-from-an-expert-teaches-principles-that-let-small-budgets-rival-large-ones",
+  "clothing-succeeds-when-it-fits-the-occasion-the-wearer-the-setting-and-every-ornament-has-purpose",
+  "learning-by-experiment-what-suits-oneself-saves-time-and-money-and-makes-expert-advice-usable",
+  "mastery-of-a-physical-skill-does-not-bring-skill-in-dressing-for-it",
+  "pressing-necessity-brings-out-abilities-in-people-that-ordinary-times-leave-untried",
+  "principles-of-stage-design-that-favour-suggestion-over-detail-carry-over-into-dress-and-home-decoration",
+  "studying-the-essentials-of-historical-dress-trains-the-judgment-needed-to-design-everyday-clothing"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "abundant-source-material-can-keep-a-beginner-from-seeing-a-subject-s-clear-lines-and-origins"
+  },
+  {
+   "record": 2,
+   "name": "principles-of-stage-design-that-favour-suggestion-over-detail-carry-over-into-dress-and-home-decoration"
+  },
+  {
+   "record": 3,
+   "name": "a-single-ornament-placed-with-care-against-its-background-outweighs-many-ornaments-placed-without-thought"
+  },
+  {
+   "record": 4,
+   "name": "mastery-of-a-physical-skill-does-not-bring-skill-in-dressing-for-it"
+  },
+  {
+   "record": 5,
+   "name": "clothing-succeeds-when-it-fits-the-occasion-the-wearer-the-setting-and-every-ornament-has-purpose"
+  },
+  {
+   "record": 6,
+   "name": "buying-one-complete-outfit-from-an-expert-teaches-principles-that-let-small-budgets-rival-large-ones"
+  },
+  {
+   "record": 7,
+   "name": "learning-by-experiment-what-suits-oneself-saves-time-and-money-and-makes-expert-advice-usable"
+  },
+  {
+   "record": 8,
+   "name": "studying-the-essentials-of-historical-dress-trains-the-judgment-needed-to-design-everyday-clothing"
+  },
+  {
+   "record": 9,
+   "name": "brief-accounts-of-an-art-gain-evidence-from-digressions-that-illustrate-the-subject"
+  },
+  {
+   "record": 10,
+   "name": "pressing-necessity-brings-out-abilities-in-people-that-ordinary-times-leave-untried"
+  }
+ ]
+}

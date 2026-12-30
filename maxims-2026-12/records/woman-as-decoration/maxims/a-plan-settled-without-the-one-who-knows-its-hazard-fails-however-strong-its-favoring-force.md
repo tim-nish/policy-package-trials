@@ -1,0 +1,3 @@
+# A plan settled without the one who knows its hazard fails however strong its favoring force
+
+The one who would have been consulted holds knowledge of a particular obstacle the plan must pass. When the plan is fixed without him, it is fixed blind to that obstacle, and a bypassed adviser rarely offers unasked what he was never asked for. The favoring force acts on a different part of the outcome than the obstacle does, so no amount of its strength removes the obstacle. The plan meets the hazard it never accounted for, and the loss there consumes whatever gain the favoring force would have brought.

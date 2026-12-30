@@ -1,0 +1,3 @@
+# A medium that answers effort with felt resistance or ease teaches alignment better than words
+
+When a learner's effort meets a second force through something that pushes back, the learner feels at once whether the effort runs with that force or against it. Aligned effort is met with ease and a stronger result, and opposed effort is met with resistance and a weaker one. This signal arrives through the same body that is making the effort, and at the moment the effort is made, so the learner can adjust as they go. Words come apart from the act and must be remembered and translated, so the felt response gives a firmer grasp than any instruction that effort joined with another force grows stronger.

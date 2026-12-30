@@ -1,0 +1,167 @@
+{
+ "run": "05",
+ "read": [
+  "a-building-habit-yields-sound-structures-only-where-unsound-ones-promptly-undo-themselves",
+  "a-capacity-forced-up-in-isolation-serves-real-demands-worse-than-one-grown-through-purposeful-activity",
+  "a-choice-arising-from-present-circumstances-and-prior-experience-can-be-steered-by-delaying-and-gathering-more",
+  "a-claim-s-elaborate-telling-earns-assent-but-only-its-predicted-outcomes-all-arriving-warrant-acting-on-it",
+  "a-covering-laid-over-a-flawed-thing-without-entering-it-changes-only-appearances",
+  "a-device-given-no-stated-purpose-imposes-its-fixed-output-instead-of-the-needed-result",
+  "a-good-obtained-without-the-labour-that-builds-regard-for-it-is-kept-carelessly",
+  "a-group-s-earliest-unchosen-practice-becomes-its-fixed-measure-so-whatever-conflicts-with-it-is-excluded",
+  "a-held-reserve-stays-idle-until-a-gap-opens-then-filling-it-makes-it-permanent",
+  "a-means-accumulated-toward-an-end-once-abundant-displaces-that-end-as-the-thing-valued",
+  "a-means-left-untended-as-its-own-goal-still-serves-an-agent-s-desired-end",
+  "a-possession-linked-only-to-settled-matters-stays-idle-before-new-trouble-however-exactly-remade",
+  "a-remedy-capped-for-irrelevant-reasons-draws-an-unlimited-reversal-that-leaves-the-main-cause-untouched",
+  "a-resource-repeatedly-diverted-to-meet-a-persistent-threat-ends-up-permanently-converted-into-defense",
+  "a-result-drawn-from-two-opposed-inputs-peaks-only-when-neither-input-outweighs-the-other",
+  "a-routinely-relayed-unquestioned-verdict-can-replace-the-evidence-it-was-meant-to-summarize",
+  "a-rule-tallied-from-past-cases-without-the-underlying-mechanism-fails-beyond-those-cases",
+  "a-surface-treatment-applied-over-a-neglected-foundation-buys-appearance-at-the-cost-of-substance",
+  "alternating-unguided-whole-practice-with-narrowed-guided-drills-lets-a-learner-thrive-at-the-real-skill",
+  "an-undertaking-s-visible-guide-taken-at-its-plainest-reading-shapes-how-it-is-carried-out",
+  "an-undertaking-that-needs-a-support-throughout-is-forfeited-whole-when-that-support-is-withdrawn",
+  "evidence-against-a-hoped-for-outcome-survives-only-when-someone-uninvested-collects-it-where-it-appears",
+  "ordering-varied-instances-from-least-to-most-demanding-reveals-any-trait-both-extremes-share",
+  "purging-a-supply-beforehand-to-fit-a-fixed-result-leaves-later-workers-no-judgment-to-make",
+  "skill-built-from-pairing-perceptions-with-outcomes-over-many-cases-cannot-pass-through-description",
+  "unexamined-habits-of-whoever-others-depend-on-shape-them-more-than-deliberate-direction-does",
+  "whatever-develops-cut-off-from-a-source-it-depends-on-lacks-what-that-source-alone-supplies",
+  "whatever-needs-two-non-substitutable-qualities-stays-unfit-when-an-act-supplies-only-one",
+  "when-a-choice-waits-on-one-unknown-quantity-that-quantity-steers-both-action-and-inquiry",
+  "when-a-provider-presses-for-prompt-proof-cheap-measurable-proxies-displace-costly-enduring-aims",
+  "when-reward-depends-on-effort-rather-than-results-effort-displaces-the-goal-and-output-piles-up-as-waste",
+  "work-that-turns-material-into-product-halts-whenever-either-its-means-of-acting-or-its-material-is-absent"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "when-a-provider-presses-for-prompt-proof-cheap-measurable-proxies-displace-costly-enduring-aims"
+  },
+  {
+   "record": 2,
+   "name": "skill-built-from-pairing-perceptions-with-outcomes-over-many-cases-cannot-pass-through-description"
+  },
+  {
+   "record": 3,
+   "name": "whatever-develops-cut-off-from-a-source-it-depends-on-lacks-what-that-source-alone-supplies"
+  },
+  {
+   "record": 4,
+   "name": "a-routinely-relayed-unquestioned-verdict-can-replace-the-evidence-it-was-meant-to-summarize"
+  },
+  {
+   "record": 5,
+   "name": "ordering-varied-instances-from-least-to-most-demanding-reveals-any-trait-both-extremes-share"
+  },
+  {
+   "record": 6,
+   "name": "a-possession-linked-only-to-settled-matters-stays-idle-before-new-trouble-however-exactly-remade"
+  },
+  {
+   "record": 7,
+   "name": "a-means-left-untended-as-its-own-goal-still-serves-an-agent-s-desired-end"
+  },
+  {
+   "record": 8,
+   "name": "a-rule-tallied-from-past-cases-without-the-underlying-mechanism-fails-beyond-those-cases"
+  },
+  {
+   "record": 9,
+   "name": "a-good-obtained-without-the-labour-that-builds-regard-for-it-is-kept-carelessly"
+  },
+  {
+   "record": 10,
+   "name": "a-building-habit-yields-sound-structures-only-where-unsound-ones-promptly-undo-themselves"
+  },
+  {
+   "record": 11,
+   "name": "a-capacity-forced-up-in-isolation-serves-real-demands-worse-than-one-grown-through-purposeful-activity"
+  },
+  {
+   "record": 12,
+   "name": "a-covering-laid-over-a-flawed-thing-without-entering-it-changes-only-appearances"
+  },
+  {
+   "record": 13,
+   "name": "unexamined-habits-of-whoever-others-depend-on-shape-them-more-than-deliberate-direction-does"
+  },
+  {
+   "record": 14,
+   "name": "a-choice-arising-from-present-circumstances-and-prior-experience-can-be-steered-by-delaying-and-gathering-more"
+  },
+  {
+   "record": 15,
+   "name": "when-a-choice-waits-on-one-unknown-quantity-that-quantity-steers-both-action-and-inquiry"
+  },
+  {
+   "record": 16,
+   "name": "a-result-drawn-from-two-opposed-inputs-peaks-only-when-neither-input-outweighs-the-other"
+  },
+  {
+   "record": 17,
+   "name": "a-surface-treatment-applied-over-a-neglected-foundation-buys-appearance-at-the-cost-of-substance"
+  },
+  {
+   "record": 18,
+   "name": "when-reward-depends-on-effort-rather-than-results-effort-displaces-the-goal-and-output-piles-up-as-waste"
+  },
+  {
+   "record": 19,
+   "name": "an-undertaking-that-needs-a-support-throughout-is-forfeited-whole-when-that-support-is-withdrawn"
+  },
+  {
+   "record": 20,
+   "name": "purging-a-supply-beforehand-to-fit-a-fixed-result-leaves-later-workers-no-judgment-to-make"
+  },
+  {
+   "record": 21,
+   "name": "whatever-needs-two-non-substitutable-qualities-stays-unfit-when-an-act-supplies-only-one"
+  },
+  {
+   "record": 22,
+   "name": "a-remedy-capped-for-irrelevant-reasons-draws-an-unlimited-reversal-that-leaves-the-main-cause-untouched"
+  },
+  {
+   "record": 23,
+   "name": "a-device-given-no-stated-purpose-imposes-its-fixed-output-instead-of-the-needed-result"
+  },
+  {
+   "record": 24,
+   "name": "a-means-accumulated-toward-an-end-once-abundant-displaces-that-end-as-the-thing-valued"
+  },
+  {
+   "record": 25,
+   "name": "work-that-turns-material-into-product-halts-whenever-either-its-means-of-acting-or-its-material-is-absent"
+  },
+  {
+   "record": 26,
+   "name": "a-held-reserve-stays-idle-until-a-gap-opens-then-filling-it-makes-it-permanent"
+  },
+  {
+   "record": 27,
+   "name": "a-group-s-earliest-unchosen-practice-becomes-its-fixed-measure-so-whatever-conflicts-with-it-is-excluded"
+  },
+  {
+   "record": 28,
+   "name": "evidence-against-a-hoped-for-outcome-survives-only-when-someone-uninvested-collects-it-where-it-appears"
+  },
+  {
+   "record": 29,
+   "name": "an-undertaking-s-visible-guide-taken-at-its-plainest-reading-shapes-how-it-is-carried-out"
+  },
+  {
+   "record": 30,
+   "name": "a-resource-repeatedly-diverted-to-meet-a-persistent-threat-ends-up-permanently-converted-into-defense"
+  },
+  {
+   "record": 31,
+   "name": "a-claim-s-elaborate-telling-earns-assent-but-only-its-predicted-outcomes-all-arriving-warrant-acting-on-it"
+  },
+  {
+   "record": 32,
+   "name": "alternating-unguided-whole-practice-with-narrowed-guided-drills-lets-a-learner-thrive-at-the-real-skill"
+  }
+ ]
+}

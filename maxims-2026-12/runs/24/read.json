@@ -1,0 +1,67 @@
+{
+ "run": "24",
+ "read": [
+  "a-barrier-between-two-overlapping-troubles-keeps-them-separate-and-usually-leaves-the-newer-one-unfed",
+  "a-better-thing-fares-no-better-than-its-otherwise-similar-counterpart-when-an-outside-factor-alone-decides",
+  "a-division-of-labour-fixed-in-advance-shapes-what-each-partner-gains-and-what-it-costs-them",
+  "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness",
+  "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false",
+  "a-substitute-chosen-for-its-nearness-and-left-untested-tends-to-undermine-the-purpose-it-serves",
+  "a-thing-that-looks-equal-to-its-counterpart-falls-short-when-those-it-works-through-are-unfit",
+  "knowledge-from-a-known-case-holds-in-a-new-one-where-a-different-source-meets-the-same-need",
+  "only-a-practitioner-who-has-deeply-mastered-a-customary-resource-can-profitably-set-it-aside-for-the-unexpected",
+  "parts-that-stand-independent-of-each-other-harm-interlocking-wholes-but-benefit-wholes-needing-unbound-parts",
+  "things-chosen-for-how-they-please-in-mild-conditions-mostly-fail-in-severe-ones-and-are-discarded",
+  "when-a-thing-breaks-with-custom-through-an-untested-novelty-only-what-has-been-tested-merits-reliance"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "things-chosen-for-how-they-please-in-mild-conditions-mostly-fail-in-severe-ones-and-are-discarded"
+  },
+  {
+   "record": 2,
+   "name": "a-better-thing-fares-no-better-than-its-otherwise-similar-counterpart-when-an-outside-factor-alone-decides"
+  },
+  {
+   "record": 3,
+   "name": "a-substitute-chosen-for-its-nearness-and-left-untested-tends-to-undermine-the-purpose-it-serves"
+  },
+  {
+   "record": 4,
+   "name": "a-division-of-labour-fixed-in-advance-shapes-what-each-partner-gains-and-what-it-costs-them"
+  },
+  {
+   "record": 5,
+   "name": "only-a-practitioner-who-has-deeply-mastered-a-customary-resource-can-profitably-set-it-aside-for-the-unexpected"
+  },
+  {
+   "record": 6,
+   "name": "a-thing-that-looks-equal-to-its-counterpart-falls-short-when-those-it-works-through-are-unfit"
+  },
+  {
+   "record": 7,
+   "name": "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false"
+  },
+  {
+   "record": 8,
+   "name": "when-a-thing-breaks-with-custom-through-an-untested-novelty-only-what-has-been-tested-merits-reliance"
+  },
+  {
+   "record": 9,
+   "name": "a-barrier-between-two-overlapping-troubles-keeps-them-separate-and-usually-leaves-the-newer-one-unfed"
+  },
+  {
+   "record": 10,
+   "name": "knowledge-from-a-known-case-holds-in-a-new-one-where-a-different-source-meets-the-same-need"
+  },
+  {
+   "record": 11,
+   "name": "parts-that-stand-independent-of-each-other-harm-interlocking-wholes-but-benefit-wholes-needing-unbound-parts"
+  },
+  {
+   "record": 12,
+   "name": "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness"
+  }
+ ]
+}

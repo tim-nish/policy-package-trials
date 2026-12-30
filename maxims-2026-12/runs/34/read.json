@@ -1,0 +1,127 @@
+{
+ "run": "34",
+ "read": [
+  "a-bare-framework-mastered-before-its-details-keeps-a-confusing-easily-forgotten-whole-navigable",
+  "a-broad-claim-that-one-thing-serves-another-convinces-only-when-its-hidden-working-is-seen-up-close",
+  "a-capacity-instilled-by-a-formative-aid-still-serves-well-after-that-aid-is-lost-unreplaced",
+  "a-change-produced-in-steps-wholly-by-an-outside-influence-comes-quickly-but-reverts-when-that-influence-ends",
+  "a-group-rich-in-one-strength-gains-a-missing-skill-once-its-laggards-have-reason-to-learn",
+  "a-habitual-process-that-meets-no-resistance-hardly-reveals-itself-however-visibly-it-changes-other-things",
+  "a-help-adopted-because-it-seems-easy-to-give-up-can-become-hard-to-give-up",
+  "a-learner-who-absorbs-a-mentor-s-distaste-for-a-method-gains-mastery-elsewhere-and-dependence-on-others",
+  "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness",
+  "a-resource-one-did-not-make-serves-reliably-when-true-understanding-affinity-and-skilful-direction-meet",
+  "a-state-raised-by-outside-support-falls-back-if-support-ends-before-it-can-sustain-itself",
+  "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false",
+  "a-stopping-rule-adopted-without-checking-it-against-the-purpose-can-end-an-effort-too-early",
+  "a-substitute-chosen-for-its-nearness-and-left-untested-tends-to-undermine-the-purpose-it-serves",
+  "an-indispensable-expert-who-personally-takes-on-an-exposing-task-can-soon-leave-learners-only-an-example",
+  "frequent-checks-by-someone-invested-in-an-outcome-make-the-work-it-depends-on-more-skilful",
+  "knowledge-from-a-known-case-holds-in-a-new-one-where-a-different-source-meets-the-same-need",
+  "optional-practice-engages-people-more-when-they-are-urged-to-change-than-when-told-to-stay",
+  "relief-from-an-enveloping-deprivation-is-easily-embraced-and-overrated-which-hides-what-it-lacks",
+  "skill-absorbed-in-a-goal-reduces-a-dependent-being-to-an-isolated-means-despite-its-fluency",
+  "what-must-fit-a-self-developing-thing-lags-far-behind-it-when-something-else-holds-it-fixed",
+  "whatever-belongs-to-two-domains-is-neglected-by-both-sides-when-each-side-shuns-the-other-s-domain",
+  "when-a-thing-breaks-with-custom-through-an-untested-novelty-only-what-has-been-tested-merits-reliance",
+  "work-shaped-by-something-uniform-teaches-widely-while-work-shaped-by-something-variable-mainly-strengthens-the-worker"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "a-capacity-instilled-by-a-formative-aid-still-serves-well-after-that-aid-is-lost-unreplaced"
+  },
+  {
+   "record": 2,
+   "name": "an-indispensable-expert-who-personally-takes-on-an-exposing-task-can-soon-leave-learners-only-an-example"
+  },
+  {
+   "record": 3,
+   "name": "knowledge-from-a-known-case-holds-in-a-new-one-where-a-different-source-meets-the-same-need"
+  },
+  {
+   "record": 4,
+   "name": "a-state-raised-by-outside-support-falls-back-if-support-ends-before-it-can-sustain-itself"
+  },
+  {
+   "record": 5,
+   "name": "a-group-rich-in-one-strength-gains-a-missing-skill-once-its-laggards-have-reason-to-learn"
+  },
+  {
+   "record": 6,
+   "name": "a-bare-framework-mastered-before-its-details-keeps-a-confusing-easily-forgotten-whole-navigable"
+  },
+  {
+   "record": 7,
+   "name": "skill-absorbed-in-a-goal-reduces-a-dependent-being-to-an-isolated-means-despite-its-fluency"
+  },
+  {
+   "record": 8,
+   "name": "optional-practice-engages-people-more-when-they-are-urged-to-change-than-when-told-to-stay"
+  },
+  {
+   "record": 9,
+   "name": "relief-from-an-enveloping-deprivation-is-easily-embraced-and-overrated-which-hides-what-it-lacks"
+  },
+  {
+   "record": 10,
+   "name": "whatever-belongs-to-two-domains-is-neglected-by-both-sides-when-each-side-shuns-the-other-s-domain"
+  },
+  {
+   "record": 11,
+   "name": "a-resource-one-did-not-make-serves-reliably-when-true-understanding-affinity-and-skilful-direction-meet"
+  },
+  {
+   "record": 12,
+   "name": "frequent-checks-by-someone-invested-in-an-outcome-make-the-work-it-depends-on-more-skilful"
+  },
+  {
+   "record": 13,
+   "name": "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness"
+  },
+  {
+   "record": 14,
+   "name": "work-shaped-by-something-uniform-teaches-widely-while-work-shaped-by-something-variable-mainly-strengthens-the-worker"
+  },
+  {
+   "record": 15,
+   "name": "a-learner-who-absorbs-a-mentor-s-distaste-for-a-method-gains-mastery-elsewhere-and-dependence-on-others"
+  },
+  {
+   "record": 16,
+   "name": "what-must-fit-a-self-developing-thing-lags-far-behind-it-when-something-else-holds-it-fixed"
+  },
+  {
+   "record": 17,
+   "name": "when-a-thing-breaks-with-custom-through-an-untested-novelty-only-what-has-been-tested-merits-reliance"
+  },
+  {
+   "record": 18,
+   "name": "a-stopping-rule-adopted-without-checking-it-against-the-purpose-can-end-an-effort-too-early"
+  },
+  {
+   "record": 19,
+   "name": "a-broad-claim-that-one-thing-serves-another-convinces-only-when-its-hidden-working-is-seen-up-close"
+  },
+  {
+   "record": 20,
+   "name": "a-habitual-process-that-meets-no-resistance-hardly-reveals-itself-however-visibly-it-changes-other-things"
+  },
+  {
+   "record": 21,
+   "name": "a-substitute-chosen-for-its-nearness-and-left-untested-tends-to-undermine-the-purpose-it-serves"
+  },
+  {
+   "record": 22,
+   "name": "a-change-produced-in-steps-wholly-by-an-outside-influence-comes-quickly-but-reverts-when-that-influence-ends"
+  },
+  {
+   "record": 23,
+   "name": "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false"
+  },
+  {
+   "record": 24,
+   "name": "a-help-adopted-because-it-seems-easy-to-give-up-can-become-hard-to-give-up"
+  }
+ ]
+}

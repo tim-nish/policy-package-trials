@@ -1,0 +1,3 @@
+# An undertaking succeeds handsomely when its able doer acts unprompted and its overseer interferes sparingly
+
+When a doer able to carry out an undertaking pursues it unprompted, and an overseer who could interfere at every point does so only sparingly, the undertaking achieves its intended result handsomely. The overseer's restraint leaves the doer's ability free to work, where constant interference would obstruct it. The doer's own drive puts that freedom to use, so that the ability is fully exerted on the undertaking. Restraint and drive thus complete each other, the one giving room and the other filling it, and their combination brings about the success.

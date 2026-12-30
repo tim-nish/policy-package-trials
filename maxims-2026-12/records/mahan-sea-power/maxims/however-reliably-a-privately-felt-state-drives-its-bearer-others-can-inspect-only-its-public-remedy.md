@@ -1,0 +1,3 @@
+# However reliably a privately felt state drives its bearer, others can inspect only its public remedy
+
+A state that is present only in its bearer's feeling stays closed to everyone else, even when it moves the bearer without fail. Reliable effects show that the state is at work, but causing something in view does not bring the cause itself into view, so no amount of regularity turns into access. What is applied to relieve the state, by contrast, is an object in the space that bearer and others share. It is therefore the only thing connected with relieving the state that others can point to and check, and their checking reaches the remedy and never the state itself.

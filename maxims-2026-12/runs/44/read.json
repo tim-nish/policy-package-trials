@@ -1,0 +1,137 @@
+{
+ "run": "44",
+ "read": [
+  "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry",
+  "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short",
+  "an-activity-cut-off-from-either-its-outcome-or-its-process-degrades-into-aimlessness-or-drudgery",
+  "beliefs-absorbed-in-childhood-without-notice-come-to-be-treated-as-unquestionable-standards-of-truth",
+  "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent",
+  "beliefs-resting-only-on-repeated-co-occurrence-of-events-cannot-separate-true-conclusions-from-false-ones",
+  "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal",
+  "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases",
+  "enthusiasm-for-wide-aims-fades-unless-it-turns-into-attention-to-detail-and-method",
+  "examining-unstated-assumptions-helps-where-they-cause-errors-but-examining-smooth-routines-breeds-boredom",
+  "many-similar-observations-add-little-evidence-unless-the-observed-cases-differ-in-their-conditions",
+  "practical-consequences-train-correct-inference-only-where-wrong-beliefs-visibly-harm-life-or-security",
+  "reading-present-facts-as-signs-of-absent-ones-makes-foresight-and-deliberate-planning-possible",
+  "signs-built-deliberately-in-advance-extend-warning-beyond-what-unaided-observation-can-detect",
+  "skills-practiced-in-isolated-drills-detached-from-any-real-purpose-transfer-poorly-to-other-work",
+  "stressing-the-avoidance-of-small-errors-diverts-learners-energy-from-constructive-thinking-into-anxiety",
+  "tasks-imposed-as-repulsive-breed-evasion-while-valued-ends-lend-interest-to-dull-means",
+  "teaching-succeeds-only-when-it-builds-on-capacities-the-learner-already-has-and-uses",
+  "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence",
+  "the-way-an-ability-serves-its-purpose-determines-what-kind-of-training-the-ability-requires",
+  "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it",
+  "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully",
+  "training-technical-skill-without-a-sense-of-ends-yields-skill-serving-any-purpose-indifferently",
+  "training-that-forces-uniform-outward-behaviour-produces-routine-and-passivity-rather-than-habits-of-thinking",
+  "where-careful-habits-are-not-deliberately-exercised-careless-opposing-habits-form-in-their-place",
+  "writing-down-exceptions-when-noticed-keeps-contrary-cases-from-being-forgotten-in-favor-of-a-theory"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "beliefs-resting-only-on-repeated-co-occurrence-of-events-cannot-separate-true-conclusions-from-false-ones"
+  },
+  {
+   "record": 2,
+   "name": "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent"
+  },
+  {
+   "record": 3,
+   "name": "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal"
+  },
+  {
+   "record": 4,
+   "name": "beliefs-absorbed-in-childhood-without-notice-come-to-be-treated-as-unquestionable-standards-of-truth"
+  },
+  {
+   "record": 5,
+   "name": "stressing-the-avoidance-of-small-errors-diverts-learners-energy-from-constructive-thinking-into-anxiety"
+  },
+  {
+   "record": 6,
+   "name": "examining-unstated-assumptions-helps-where-they-cause-errors-but-examining-smooth-routines-breeds-boredom"
+  },
+  {
+   "record": 7,
+   "name": "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it"
+  },
+  {
+   "record": 8,
+   "name": "writing-down-exceptions-when-noticed-keeps-contrary-cases-from-being-forgotten-in-favor-of-a-theory"
+  },
+  {
+   "record": 9,
+   "name": "teaching-succeeds-only-when-it-builds-on-capacities-the-learner-already-has-and-uses"
+  },
+  {
+   "record": 10,
+   "name": "an-activity-cut-off-from-either-its-outcome-or-its-process-degrades-into-aimlessness-or-drudgery"
+  },
+  {
+   "record": 11,
+   "name": "skills-practiced-in-isolated-drills-detached-from-any-real-purpose-transfer-poorly-to-other-work"
+  },
+  {
+   "record": 12,
+   "name": "tasks-imposed-as-repulsive-breed-evasion-while-valued-ends-lend-interest-to-dull-means"
+  },
+  {
+   "record": 13,
+   "name": "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry"
+  },
+  {
+   "record": 14,
+   "name": "signs-built-deliberately-in-advance-extend-warning-beyond-what-unaided-observation-can-detect"
+  },
+  {
+   "record": 15,
+   "name": "practical-consequences-train-correct-inference-only-where-wrong-beliefs-visibly-harm-life-or-security"
+  },
+  {
+   "record": 16,
+   "name": "reading-present-facts-as-signs-of-absent-ones-makes-foresight-and-deliberate-planning-possible"
+  },
+  {
+   "record": 17,
+   "name": "many-similar-observations-add-little-evidence-unless-the-observed-cases-differ-in-their-conditions"
+  },
+  {
+   "record": 18,
+   "name": "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases"
+  },
+  {
+   "record": 19,
+   "name": "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence"
+  },
+  {
+   "record": 20,
+   "name": "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short"
+  },
+  {
+   "record": 21,
+   "name": "where-careful-habits-are-not-deliberately-exercised-careless-opposing-habits-form-in-their-place"
+  },
+  {
+   "record": 22,
+   "name": "enthusiasm-for-wide-aims-fades-unless-it-turns-into-attention-to-detail-and-method"
+  },
+  {
+   "record": 23,
+   "name": "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully"
+  },
+  {
+   "record": 24,
+   "name": "training-technical-skill-without-a-sense-of-ends-yields-skill-serving-any-purpose-indifferently"
+  },
+  {
+   "record": 25,
+   "name": "the-way-an-ability-serves-its-purpose-determines-what-kind-of-training-the-ability-requires"
+  },
+  {
+   "record": 26,
+   "name": "training-that-forces-uniform-outward-behaviour-produces-routine-and-passivity-rather-than-habits-of-thinking"
+  }
+ ]
+}

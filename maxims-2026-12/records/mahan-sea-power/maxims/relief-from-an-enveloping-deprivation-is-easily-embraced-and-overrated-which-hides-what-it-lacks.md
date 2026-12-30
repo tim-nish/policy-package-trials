@@ -1,0 +1,3 @@
+# Relief from an enveloping deprivation is easily embraced and overrated, which hides what it lacks
+
+When a condition surrounds a person and makes them long for its opposite, whatever breaks that condition is embraced at once and valued above its worth. The surrounding condition does the work of winning the person over, so the relief is judged by its contrast with what it ends and not by examination of what it contains. Because acceptance comes so easily, nothing prompts the scrutiny that would reveal a missing part. The relief's lack therefore goes unnoticed, both by the person who longed for it and by those who share the moment.

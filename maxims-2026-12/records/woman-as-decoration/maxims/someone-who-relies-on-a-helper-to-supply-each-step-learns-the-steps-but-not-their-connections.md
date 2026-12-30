@@ -1,0 +1,3 @@
+# Someone who relies on a helper to supply each step learns the steps but not their connections
+
+When a helper supplies each step of a sequence as it is needed, the learner never has to hold the steps or the passage from one to the next, so neither is learned. Later study can fix the steps one by one, but steps studied singly carry nothing of what comes before or after them, because the connections were only ever held by the helper who joined them in practice. So the learner can know every part and still be unable to perform the whole, contrary to the expectation that knowing the parts amounts to knowing the sequence.

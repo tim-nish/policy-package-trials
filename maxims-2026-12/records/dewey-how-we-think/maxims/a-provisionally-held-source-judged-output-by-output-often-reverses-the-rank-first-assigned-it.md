@@ -1,0 +1,3 @@
+# A provisionally held source, judged output by output, often reverses the rank first assigned it
+
+When a holder keeps a source without yet deciding to own or return it, the pending decision gives them reason to examine each of its outputs separately instead of trusting a settled verdict. The rank given before that holding was drawn from a summary impression or a reputation, not from the outputs counted one at a time. Each separately handled output adds direct evidence, and as that evidence builds it can overturn the summary entirely. So a source first placed at one extreme can end up at the other, because its first standing never rested on the evidence that now decides it.

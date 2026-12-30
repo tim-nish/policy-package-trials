@@ -1,0 +1,3 @@
+# A seemingly pointless step in a brief showing teaches most when the task inherits older form
+
+When a task takes its shape from some earlier practice, some of its steps make sense only because of that origin. To someone who sees just the present task, those steps look idle or out of place. In a short demonstration the learner cannot work out every reason alone, so the step that seems off target is the one that most needs explaining. Once its link to the older source is shown, the task's hidden logic comes into view, and the learner gains knowledge they can act on that the visible steps alone would never have given them.

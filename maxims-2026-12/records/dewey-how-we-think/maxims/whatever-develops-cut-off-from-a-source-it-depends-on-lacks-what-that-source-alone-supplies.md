@@ -1,0 +1,3 @@
+# Whatever develops cut off from a source it depends on lacks what that source alone supplies
+
+Some qualities a developing thing needs cannot arise from within it but come only through ongoing contact with something outside. When development proceeds in isolation from that source, it continues on its own internal resources, which can repeat and refine what is already present but cannot generate what the source would have contributed. The result is a thing that may appear complete by its own measures yet is missing exactly what the absent source provides, and the lack shows when it finally meets the conditions that source represented.

@@ -1,0 +1,3 @@
+# Things chosen for how they please in mild conditions mostly fail in severe ones and are discarded
+
+When people choose something they depend on for how well it does in mild conditions, and a liking among them sways the choice, they mostly get something that severe conditions ruin. Mild conditions show only what pleases and make no demand on endurance, so the weakness goes unseen, and the liking leaves the chooser less inclined to ask about it. The passing of the mildness then takes away some of what resistance the thing had, so that it meets the severity weaker than when it was chosen. Most of it fails beyond repair, and since what cannot be restored no longer serves, it is discarded.

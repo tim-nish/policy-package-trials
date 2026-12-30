@@ -1,0 +1,82 @@
+{
+ "run": "14",
+ "read": [
+  "a-general-idea-grows-by-applying-one-experience-to-new-cases-not-by-subtracting-differences",
+  "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry",
+  "behavior-that-resembles-someone-else-s-is-often-learned-by-trial-and-testing-not-copying",
+  "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent",
+  "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal",
+  "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases",
+  "knowledge-kept-tied-to-one-particular-instance-cannot-grow-or-guide-judgment-of-new-cases",
+  "many-similar-observations-add-little-evidence-unless-the-observed-cases-differ-in-their-conditions",
+  "qualities-of-sense-and-feeling-are-learned-only-by-direct-experience-not-by-words",
+  "reasoning-can-make-an-idea-rich-and-plausible-yet-only-matching-observations-establish-its-validity",
+  "skill-built-from-handling-individual-cases-often-cannot-be-restated-as-explicit-transferable-rules",
+  "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence",
+  "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it",
+  "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully",
+  "what-an-object-is-to-a-perceiver-depends-on-the-absent-things-it-signifies"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully"
+  },
+  {
+   "record": 2,
+   "name": "reasoning-can-make-an-idea-rich-and-plausible-yet-only-matching-observations-establish-its-validity"
+  },
+  {
+   "record": 3,
+   "name": "skill-built-from-handling-individual-cases-often-cannot-be-restated-as-explicit-transferable-rules"
+  },
+  {
+   "record": 4,
+   "name": "qualities-of-sense-and-feeling-are-learned-only-by-direct-experience-not-by-words"
+  },
+  {
+   "record": 5,
+   "name": "behavior-that-resembles-someone-else-s-is-often-learned-by-trial-and-testing-not-copying"
+  },
+  {
+   "record": 6,
+   "name": "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence"
+  },
+  {
+   "record": 7,
+   "name": "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry"
+  },
+  {
+   "record": 8,
+   "name": "knowledge-kept-tied-to-one-particular-instance-cannot-grow-or-guide-judgment-of-new-cases"
+  },
+  {
+   "record": 9,
+   "name": "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent"
+  },
+  {
+   "record": 10,
+   "name": "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases"
+  },
+  {
+   "record": 11,
+   "name": "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it"
+  },
+  {
+   "record": 12,
+   "name": "what-an-object-is-to-a-perceiver-depends-on-the-absent-things-it-signifies"
+  },
+  {
+   "record": 13,
+   "name": "many-similar-observations-add-little-evidence-unless-the-observed-cases-differ-in-their-conditions"
+  },
+  {
+   "record": 14,
+   "name": "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal"
+  },
+  {
+   "record": 15,
+   "name": "a-general-idea-grows-by-applying-one-experience-to-new-cases-not-by-subtracting-differences"
+  }
+ ]
+}

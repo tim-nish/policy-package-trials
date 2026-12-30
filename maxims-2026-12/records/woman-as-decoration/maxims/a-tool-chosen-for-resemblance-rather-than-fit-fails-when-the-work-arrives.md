@@ -1,0 +1,3 @@
+# A tool chosen for resemblance rather than fit fails when the work arrives
+
+When someone selects a means for its likeness to an admired model rather than for its fitness to the demands ahead, they trade the capacity they will need for a resemblance that does no work. A warning about the poor fit does not help, because the choice was never governed by fit in the first place. The demand then arrives indifferent to whom the tool resembles and tests only what it can do. So the very thing the person relies on cannot meet the demand, and it shuts them out of the work at the moment that work counts.

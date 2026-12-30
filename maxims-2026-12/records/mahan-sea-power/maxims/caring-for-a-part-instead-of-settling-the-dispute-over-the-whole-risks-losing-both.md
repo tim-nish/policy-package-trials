@@ -1,0 +1,3 @@
+# Caring for a part instead of settling the dispute over the whole risks losing both
+
+When a person's hold on a whole depends on an unsettled dispute, and that person spends an open chance to settle it on caring for one part of the whole, the person may lose the whole and the cared-for part with it. Care given to the part does nothing to the dispute, because the dispute is settled only between the opponents and not by the condition of anything inside the whole. The dispute therefore stays open and can still go against the person. Since the person has the part only through the whole, losing the whole would take away the very thing the care was spent on.

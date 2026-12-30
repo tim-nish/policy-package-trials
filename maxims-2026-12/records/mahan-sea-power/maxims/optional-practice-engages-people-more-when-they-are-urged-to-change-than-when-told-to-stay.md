@@ -1,0 +1,3 @@
+# Optional practice engages people more when they are urged to change than when told to stay
+
+When people are free to take up a practice or leave it, a message that their present way of doing things needs changing makes them work at it eagerly and gain much, while a message that their present way should be kept leaves them working at it listlessly and gaining little. This is because practice is a means of becoming different, and where nothing compels the effort, its force must come from what the person sees the practice as being for. The call to change gives the practice a purpose, so effort feels worthwhile and builds skill; the call to stay the same removes that purpose, so the same open opportunity draws only idle effort.

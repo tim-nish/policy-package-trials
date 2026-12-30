@@ -1,0 +1,92 @@
+{
+ "run": "45",
+ "read": [
+  "a-question-to-be-answered-steers-which-suggestions-a-thinker-tests-and-which-facts-are-sought",
+  "a-suggested-idea-becomes-reasoned-belief-only-when-the-observed-fact-counts-as-evidence-for-it",
+  "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry",
+  "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short",
+  "activity-gains-continuity-and-value-when-each-step-is-felt-to-lead-toward-an-outcome",
+  "an-explanation-is-confirmed-by-checking-for-new-details-it-predicts-not-the-original-ones",
+  "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent",
+  "enthusiasm-for-wide-aims-fades-unless-it-turns-into-attention-to-detail-and-method",
+  "examining-facts-more-widely-and-in-finer-detail-changes-which-explanations-come-to-mind",
+  "inference-that-cannot-be-avoided-needs-control-of-its-conditions-to-lower-the-risk-of-error",
+  "practical-consequences-train-correct-inference-only-where-wrong-beliefs-visibly-harm-life-or-security",
+  "reading-present-facts-as-signs-of-absent-ones-makes-foresight-and-deliberate-planning-possible",
+  "reasoning-can-make-an-idea-rich-and-plausible-yet-only-matching-observations-establish-its-validity",
+  "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence",
+  "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it",
+  "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully",
+  "writing-down-exceptions-when-noticed-keeps-contrary-cases-from-being-forgotten-in-favor-of-a-theory"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully"
+  },
+  {
+   "record": 2,
+   "name": "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short"
+  },
+  {
+   "record": 3,
+   "name": "inference-that-cannot-be-avoided-needs-control-of-its-conditions-to-lower-the-risk-of-error"
+  },
+  {
+   "record": 4,
+   "name": "reading-present-facts-as-signs-of-absent-ones-makes-foresight-and-deliberate-planning-possible"
+  },
+  {
+   "record": 5,
+   "name": "an-explanation-is-confirmed-by-checking-for-new-details-it-predicts-not-the-original-ones"
+  },
+  {
+   "record": 6,
+   "name": "writing-down-exceptions-when-noticed-keeps-contrary-cases-from-being-forgotten-in-favor-of-a-theory"
+  },
+  {
+   "record": 7,
+   "name": "practical-consequences-train-correct-inference-only-where-wrong-beliefs-visibly-harm-life-or-security"
+  },
+  {
+   "record": 8,
+   "name": "enthusiasm-for-wide-aims-fades-unless-it-turns-into-attention-to-detail-and-method"
+  },
+  {
+   "record": 9,
+   "name": "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry"
+  },
+  {
+   "record": 10,
+   "name": "a-suggested-idea-becomes-reasoned-belief-only-when-the-observed-fact-counts-as-evidence-for-it"
+  },
+  {
+   "record": 11,
+   "name": "reasoning-can-make-an-idea-rich-and-plausible-yet-only-matching-observations-establish-its-validity"
+  },
+  {
+   "record": 12,
+   "name": "activity-gains-continuity-and-value-when-each-step-is-felt-to-lead-toward-an-outcome"
+  },
+  {
+   "record": 13,
+   "name": "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent"
+  },
+  {
+   "record": 14,
+   "name": "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it"
+  },
+  {
+   "record": 15,
+   "name": "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence"
+  },
+  {
+   "record": 16,
+   "name": "examining-facts-more-widely-and-in-finer-detail-changes-which-explanations-come-to-mind"
+  },
+  {
+   "record": 17,
+   "name": "a-question-to-be-answered-steers-which-suggestions-a-thinker-tests-and-which-facts-are-sought"
+  }
+ ]
+}

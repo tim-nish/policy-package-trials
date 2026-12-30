@@ -1,0 +1,3 @@
+# A successor to a group whose every task used one practice will publicly renounce it as harmful
+
+When a group relies on one practice at every step of its work, its members absorb that practice's effects continually, so any harm shows up clearly in their bodies and can be documented. A body that takes over from that group has no habit, identity or past investment tied to the practice, so dropping it costs the successor little. The predecessors' measured injuries also give the successor clear grounds for the change and a public way to mark its break from the old regime. So the successor is likely to abandon the practice openly and cite the damage it did to those who followed it.

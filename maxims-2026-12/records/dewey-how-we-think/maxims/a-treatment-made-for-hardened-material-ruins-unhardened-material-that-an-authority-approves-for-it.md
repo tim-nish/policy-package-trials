@@ -1,0 +1,3 @@
+# A treatment made for hardened material ruins unhardened material that an authority approves for it
+
+Some treatments only work on material that has already gone through a hardening step, because they rely on the strength or sealed surface that step produces. When an authority approves the treatment for material that skipped the step, the approval sets aside the condition the treatment depends on. The material has no way to resist what the treatment does to it, so the treatment damages it instead of finishing it. The smooth result the treatment promises turns into the very defect it was meant to prevent.

@@ -1,0 +1,3 @@
+# What must fit a self-developing thing lags far behind it when something else holds it fixed
+
+When one thing changes by its own activity, and a second thing that ought to fit it is held in place by a third, the second falls far behind the first. The first needs nothing beyond itself in order to change, so its change goes on accumulating. The second cannot answer that change, however great the misfit becomes, until what holds it gives way, and the growing misfit does not itself bring that release. The lag therefore lasts as long as the hold does, and the fit is restored only once the hold ends.

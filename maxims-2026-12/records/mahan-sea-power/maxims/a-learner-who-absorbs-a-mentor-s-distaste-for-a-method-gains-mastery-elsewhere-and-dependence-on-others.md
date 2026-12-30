@@ -1,0 +1,3 @@
+# A learner who absorbs a mentor's distaste for a method gains mastery elsewhere and dependence on others
+
+When a mentor's way of training itself carries distaste for a method, the learner takes in the distaste along with the skill and gives up all but a remnant of that method. This one renunciation has two consequences. The effort and attention withdrawn from the abandoned method go wholly into the favoured one, which the learner explores in full and masters. Yet the need for what the abandoned method provides does not vanish with it, so wherever that need arises the learner must rely on someone else who practises it.

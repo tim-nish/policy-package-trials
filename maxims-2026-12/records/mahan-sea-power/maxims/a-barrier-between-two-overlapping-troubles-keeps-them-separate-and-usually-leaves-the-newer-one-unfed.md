@@ -1,0 +1,3 @@
+# A barrier between two overlapping troubles keeps them separate and usually leaves the newer one unfed
+
+When a second trouble reaches someone still dealing with a first, a barrier between the two relieves that person, because troubles that cannot reach each other cannot combine into one larger trouble. Alongside this, the newer trouble depends on a source outside itself that lapses at intervals, so it loses its support whenever that source lapses. The exception comes from the older trouble, which, being still unfinished, remains active enough to restore the source and so keep the newer one supplied.

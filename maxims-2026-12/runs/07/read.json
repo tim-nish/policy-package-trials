@@ -1,0 +1,27 @@
+{
+ "run": "07",
+ "read": [
+  "a-striking-likeness-between-two-things-makes-an-observer-overlook-the-differences-between-them",
+  "a-widely-accepted-opinion-that-nobody-tests-can-lead-capable-people-into-failure",
+  "only-a-group-drilled-in-regular-movement-can-safely-depart-from-it-when-opportunity-arises",
+  "practices-from-obsolete-equipment-still-teach-principles-when-compared-by-essential-features-rather-than-details"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "practices-from-obsolete-equipment-still-teach-principles-when-compared-by-essential-features-rather-than-details"
+  },
+  {
+   "record": 2,
+   "name": "a-striking-likeness-between-two-things-makes-an-observer-overlook-the-differences-between-them"
+  },
+  {
+   "record": 3,
+   "name": "only-a-group-drilled-in-regular-movement-can-safely-depart-from-it-when-opportunity-arises"
+  },
+  {
+   "record": 4,
+   "name": "a-widely-accepted-opinion-that-nobody-tests-can-lead-capable-people-into-failure"
+  }
+ ]
+}

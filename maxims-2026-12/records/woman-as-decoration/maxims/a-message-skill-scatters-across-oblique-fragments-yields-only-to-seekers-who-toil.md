@@ -1,0 +1,3 @@
+# A message skill scatters across oblique fragments yields only to seekers who toil
+
+When a maker's skill disperses a message across indirect fragments, no single fragment carries it, so a seeker must gather the pieces, test readings and reassemble the whole before the message appears. The toil is therefore not incidental but the price the scattering itself imposes. A statement of the same message puts it whole in one place, so it gives itself up at once to anyone who reads, whether or not they labor. What separates toiling seekers from effortless comers is thus the form of the message, not its content.

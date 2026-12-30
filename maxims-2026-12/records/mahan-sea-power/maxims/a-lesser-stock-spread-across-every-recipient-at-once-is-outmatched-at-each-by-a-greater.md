@@ -1,0 +1,3 @@
+# A lesser stock spread across every recipient at once is outmatched at each by a greater
+
+When a greater stock gives only a limited part of itself to any one recipient, a lesser stock that divides itself among all the recipients at once gives each of them less than the greater does. Division shrinks what each recipient gets from the lesser stock to its whole divided by their number, and that share falls below even the partial portion the greater stock can afford for each. The lesser stock, kept whole for one recipient, could have exceeded that portion there, because the greater commits only a fraction of itself at any single point. By trying to be present everywhere, it gives up the concentration that was its only means of surpassing the greater anywhere.

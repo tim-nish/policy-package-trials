@@ -1,0 +1,3 @@
+# Knowledge from a known case holds in a new one where a different source meets the same need
+
+What is learned in a known case carries over to a new case that lacks the original source of what the result depends on, provided that another source supplies it there and whoever compares the cases judges them by that need and not by its source. The result follows from the need being met, and the source matters only because it meets that need. A change of source therefore leaves the cause of the result in place, and what was learned about that cause stays true. Someone who judges by the source sees only a difference between the cases, while someone who judges by the need sees that they are alike in what matters and can rightly use what the first case taught.

@@ -1,0 +1,3 @@
+# Work shaped by something uniform teaches widely, while work shaped by something variable mainly strengthens the worker
+
+When something outside the worker decides the form of a piece of work, what the worker learns is a fit to that thing. If the thing is nearly the same wherever such work is done, the fit holds there too, and the worker carries away an understanding that serves across all of it. If the thing differs greatly from one case to the next, the fit holds only for the case that taught it, and what the worker keeps for use elsewhere is chiefly the capacity built up by the effort itself. The reach of the learning therefore follows from how little or how much the shaping thing varies.

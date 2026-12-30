@@ -1,0 +1,3 @@
+# A division of labour fixed in advance shapes what each partner gains and what it costs them
+
+When partners pursue a shared goal under a plan that assigns each a different part, each spends the effort almost wholly on that part, and the plan thereby settles in advance what each will come away with. Gains grow out of what a person repeatedly does, so partners who do different things end with different gains, even though the goal was common to both. Costs follow the same path: because the plan keeps the more demanding part with one partner, its strain falls on that same person again and again without being shared, and so accumulates into a steady loss of strength.

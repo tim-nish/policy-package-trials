@@ -1,0 +1,42 @@
+{
+ "run": "09",
+ "read": [
+  "a-body-trained-to-hold-controlled-posture-acts-at-once-since-none-of-its-preparation-is-left-to-the-moment",
+  "mastery-of-a-physical-skill-does-not-bring-skill-in-dressing-for-it",
+  "pressing-necessity-brings-out-abilities-in-people-that-ordinary-times-leave-untried",
+  "the-wearer-s-state-of-mind-decides-whether-fine-clothes-lift-the-wearer-or-weigh-the-wearer-down",
+  "upheavals-of-war-or-revolution-make-public-taste-turn-toward-simplicity-in-dress-and-furnishing",
+  "what-one-country-s-circumstances-show-about-people-holds-only-for-that-country",
+  "when-labour-shortages-move-people-into-unfamiliar-jobs-working-dress-changes-to-fit-the-work"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "what-one-country-s-circumstances-show-about-people-holds-only-for-that-country"
+  },
+  {
+   "record": 2,
+   "name": "a-body-trained-to-hold-controlled-posture-acts-at-once-since-none-of-its-preparation-is-left-to-the-moment"
+  },
+  {
+   "record": 3,
+   "name": "pressing-necessity-brings-out-abilities-in-people-that-ordinary-times-leave-untried"
+  },
+  {
+   "record": 4,
+   "name": "the-wearer-s-state-of-mind-decides-whether-fine-clothes-lift-the-wearer-or-weigh-the-wearer-down"
+  },
+  {
+   "record": 5,
+   "name": "upheavals-of-war-or-revolution-make-public-taste-turn-toward-simplicity-in-dress-and-furnishing"
+  },
+  {
+   "record": 6,
+   "name": "when-labour-shortages-move-people-into-unfamiliar-jobs-working-dress-changes-to-fit-the-work"
+  },
+  {
+   "record": 7,
+   "name": "mastery-of-a-physical-skill-does-not-bring-skill-in-dressing-for-it"
+  }
+ ]
+}

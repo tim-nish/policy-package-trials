@@ -1,0 +1,5 @@
+# The situation
+The author rejects the common assumption that a pupil has no method unless the pupil states a formal procedure from the outset. The author holds that an unconscious logical habit develops first and that a stated method follows from repeated use. The author attributes the schoolroom habit of starting with fixed formulae to teachers who see their own best understanding in clear-cut form. The author describes analysis as emphasis and synthesis as placing, and treats every judgment as both at once. The author then examines a debate over whether geography teaching should be analytic or synthetic. The author shows that the pupil's knowledge of the home locality is vague and already reaches beyond the locality to the sky and the horizon. The author concludes that analysis and synthesis each depend on the other, so a teaching method that claims to use only one of them conflicts with normal judgment.
+
+# The question
+I am a teacher of geography preparing the first lessons for my pupils. How should I decide where the lessons begin, and at what point should I have the pupils state a formal method?

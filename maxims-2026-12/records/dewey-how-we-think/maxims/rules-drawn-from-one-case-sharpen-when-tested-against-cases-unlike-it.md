@@ -1,0 +1,3 @@
+# Rules drawn from one case sharpen when tested against cases unlike it
+
+A body of rules drawn wholly from a single case carries that case's particulars mixed in with whatever truly holds beyond it. When the rules are applied to cases far from their source, those cases conflict with the rules in definite ways. Each conflict exposes a rule that fails, which can then be overruled, and shows which rule holds everywhere, which can then be stressed. A gist distilled from many scattered cases at once never meets such conflicts, because the averaging blurs them, and so it stays a loose and undiscriminating jumble.

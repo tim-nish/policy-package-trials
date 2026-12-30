@@ -1,0 +1,3 @@
+# A compelled movement beyond guided ground, pushed by an unopposed force, reaches a hazard unless two controls constrain it
+
+When a movement must happen and must leave ground whose bounds once guided it, nothing in that ground protects it any longer, and a past record of safe passages offers no protection either. A steady force that nothing counters will keep displacing it toward whatever hazard lies on that side. Safe arrival needs two separate controls. One fixes the direction of travel against the displacement. The other limits how much moves forward at once, so that any error that remains stays small enough to correct before it reaches the hazard.

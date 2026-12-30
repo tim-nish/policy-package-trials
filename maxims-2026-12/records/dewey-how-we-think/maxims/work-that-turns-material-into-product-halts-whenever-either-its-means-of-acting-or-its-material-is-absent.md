@@ -1,0 +1,3 @@
+# Work that turns material into product halts whenever either its means of acting or its material is absent
+
+Any productive work that transforms a supply of material into a product needs two distinct inputs at once: a means that does the transforming and the material that gets transformed. Each input is necessary and neither can stand in for the other, so having one in full does nothing to make up for missing the other. Without the material, the means has nothing to act on, and without the means, the material just sits there unchanged. The work therefore produces nothing until both are present together, whatever demand, order or payment has called for it.

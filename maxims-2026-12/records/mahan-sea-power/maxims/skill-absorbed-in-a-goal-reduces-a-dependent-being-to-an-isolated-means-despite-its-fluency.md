@@ -1,0 +1,3 @@
+# Skill absorbed in a goal reduces a dependent being to an isolated means despite its fluency
+
+When a skilled agent becomes so absorbed in a goal that it disregards signs of distress in a being who cannot refuse, it turns that being into a mere means and cuts it off from its companions. This follows because absorption admits only what serves the goal: the being's distress drops out of view, its usefulness alone remains, and its ties to others count for nothing or appear as interference. Since the being cannot refuse, nothing from its side corrects the narrowed view. Skill makes the agent surer than a novice but does not prevent either harm, because it governs how well the act is carried out and not what the agent attends to.

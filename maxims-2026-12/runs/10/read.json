@@ -1,0 +1,127 @@
+{
+ "run": "10",
+ "read": [
+  "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry",
+  "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short",
+  "activity-gains-continuity-and-value-when-each-step-is-felt-to-lead-toward-an-outcome",
+  "an-activity-cut-off-from-either-its-outcome-or-its-process-degrades-into-aimlessness-or-drudgery",
+  "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent",
+  "beliefs-resting-only-on-repeated-co-occurrence-of-events-cannot-separate-true-conclusions-from-false-ones",
+  "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal",
+  "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases",
+  "enthusiasm-for-wide-aims-fades-unless-it-turns-into-attention-to-detail-and-method",
+  "examining-unstated-assumptions-helps-where-they-cause-errors-but-examining-smooth-routines-breeds-boredom",
+  "instinctive-movements-become-skilled-control-only-when-successful-ones-are-consciously-chosen-and-ordered-toward-a-goal",
+  "many-similar-observations-add-little-evidence-unless-the-observed-cases-differ-in-their-conditions",
+  "practical-consequences-train-correct-inference-only-where-wrong-beliefs-visibly-harm-life-or-security",
+  "reading-present-facts-as-signs-of-absent-ones-makes-foresight-and-deliberate-planning-possible",
+  "signs-built-deliberately-in-advance-extend-warning-beyond-what-unaided-observation-can-detect",
+  "skill-built-from-handling-individual-cases-often-cannot-be-restated-as-explicit-transferable-rules",
+  "skills-practiced-in-isolated-drills-detached-from-any-real-purpose-transfer-poorly-to-other-work",
+  "stressing-the-avoidance-of-small-errors-diverts-learners-energy-from-constructive-thinking-into-anxiety",
+  "tasks-imposed-as-repulsive-breed-evasion-while-valued-ends-lend-interest-to-dull-means",
+  "the-way-an-ability-serves-its-purpose-determines-what-kind-of-training-the-ability-requires",
+  "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully",
+  "training-technical-skill-without-a-sense-of-ends-yields-skill-serving-any-purpose-indifferently",
+  "training-that-forces-uniform-outward-behaviour-produces-routine-and-passivity-rather-than-habits-of-thinking",
+  "where-careful-habits-are-not-deliberately-exercised-careless-opposing-habits-form-in-their-place"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "signs-built-deliberately-in-advance-extend-warning-beyond-what-unaided-observation-can-detect"
+  },
+  {
+   "record": 2,
+   "name": "practical-consequences-train-correct-inference-only-where-wrong-beliefs-visibly-harm-life-or-security"
+  },
+  {
+   "record": 3,
+   "name": "beliefs-resting-only-on-repeated-co-occurrence-of-events-cannot-separate-true-conclusions-from-false-ones"
+  },
+  {
+   "record": 4,
+   "name": "an-activity-cut-off-from-either-its-outcome-or-its-process-degrades-into-aimlessness-or-drudgery"
+  },
+  {
+   "record": 5,
+   "name": "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry"
+  },
+  {
+   "record": 6,
+   "name": "the-way-an-ability-serves-its-purpose-determines-what-kind-of-training-the-ability-requires"
+  },
+  {
+   "record": 7,
+   "name": "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases"
+  },
+  {
+   "record": 8,
+   "name": "activity-gains-continuity-and-value-when-each-step-is-felt-to-lead-toward-an-outcome"
+  },
+  {
+   "record": 9,
+   "name": "instinctive-movements-become-skilled-control-only-when-successful-ones-are-consciously-chosen-and-ordered-toward-a-goal"
+  },
+  {
+   "record": 10,
+   "name": "reading-present-facts-as-signs-of-absent-ones-makes-foresight-and-deliberate-planning-possible"
+  },
+  {
+   "record": 11,
+   "name": "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent"
+  },
+  {
+   "record": 12,
+   "name": "skill-built-from-handling-individual-cases-often-cannot-be-restated-as-explicit-transferable-rules"
+  },
+  {
+   "record": 13,
+   "name": "enthusiasm-for-wide-aims-fades-unless-it-turns-into-attention-to-detail-and-method"
+  },
+  {
+   "record": 14,
+   "name": "skills-practiced-in-isolated-drills-detached-from-any-real-purpose-transfer-poorly-to-other-work"
+  },
+  {
+   "record": 15,
+   "name": "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short"
+  },
+  {
+   "record": 16,
+   "name": "tasks-imposed-as-repulsive-breed-evasion-while-valued-ends-lend-interest-to-dull-means"
+  },
+  {
+   "record": 17,
+   "name": "stressing-the-avoidance-of-small-errors-diverts-learners-energy-from-constructive-thinking-into-anxiety"
+  },
+  {
+   "record": 18,
+   "name": "where-careful-habits-are-not-deliberately-exercised-careless-opposing-habits-form-in-their-place"
+  },
+  {
+   "record": 19,
+   "name": "many-similar-observations-add-little-evidence-unless-the-observed-cases-differ-in-their-conditions"
+  },
+  {
+   "record": 20,
+   "name": "training-that-forces-uniform-outward-behaviour-produces-routine-and-passivity-rather-than-habits-of-thinking"
+  },
+  {
+   "record": 21,
+   "name": "training-technical-skill-without-a-sense-of-ends-yields-skill-serving-any-purpose-indifferently"
+  },
+  {
+   "record": 22,
+   "name": "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal"
+  },
+  {
+   "record": 23,
+   "name": "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully"
+  },
+  {
+   "record": 24,
+   "name": "examining-unstated-assumptions-helps-where-they-cause-errors-but-examining-smooth-routines-breeds-boredom"
+  }
+ ]
+}

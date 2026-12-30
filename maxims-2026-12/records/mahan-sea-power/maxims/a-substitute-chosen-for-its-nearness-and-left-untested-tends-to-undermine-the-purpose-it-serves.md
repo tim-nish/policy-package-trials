@@ -1,0 +1,3 @@
+# A substitute chosen for its nearness and left untested tends to undermine the purpose it serves
+
+When most of the means suited to a purpose are held by another use, whoever pursues that purpose is pressed to fill the gap with a substitute. If the substitute is taken because it is close at hand and is not checked, nothing in the choice has tested whether it has the property the purpose depends on, since nearness says nothing about fitness. Any lack of that property therefore goes unnoticed until the substitute is already in use, where it acts directly on the outcome and makes it worse than the proper means would have.

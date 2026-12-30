@@ -1,0 +1,3 @@
+# A practice pushed to exclusive reliance on one option provokes a predictable swing toward what it excluded
+
+When a group commits wholly to a single option, the costs of that option accumulate unrelieved while everything it shut out goes untried, so pressure builds until the group turns toward the excluded alternatives. Because this reaction arises from the structure of exclusive commitment rather than from the particulars of any one case, comparable groups under the same commitment react in the same way. An observer who has a documented record of that reaction in one such group can therefore foresee it in another and prepare for it before it happens.

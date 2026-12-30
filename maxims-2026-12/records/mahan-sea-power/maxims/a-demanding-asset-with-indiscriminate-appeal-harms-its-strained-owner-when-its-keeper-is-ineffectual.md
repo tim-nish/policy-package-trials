@@ -1,0 +1,3 @@
+# A demanding asset with indiscriminate appeal harms its strained owner when its keeper is ineffectual
+
+The quality that makes a demanding asset attractive to those who benefit its owner does not discriminate, so it serves an exploiter just as readily. Only active control decides whom that appeal serves, and a keeper who lacks the strength, resolve and nearness to exercise it leaves the asset open to whoever comes to take advantage. The appeal that brought the owner support then becomes the channel of loss. Because the owner is already under strain and relies on that support, the loss deepens the existing trouble instead of being absorbed.

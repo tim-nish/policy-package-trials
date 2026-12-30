@@ -1,0 +1,3 @@
+# Parts that stand independent of each other harm interlocking wholes but benefit wholes needing unbound parts
+
+When parts do not depend on or shape one another, a whole that requires them to interlock fails, because each part holds to its own course and none adjusts to or supports the rest. The same independence benefits a whole that requires unbound parts, because each part, neither leaning on the others nor restrained by them, develops more fully than a dependent part would. Independence among parts is therefore neither a fault nor a merit in itself; the one trait harms or benefits according to whether the whole demands mutual reliance or freedom from it.

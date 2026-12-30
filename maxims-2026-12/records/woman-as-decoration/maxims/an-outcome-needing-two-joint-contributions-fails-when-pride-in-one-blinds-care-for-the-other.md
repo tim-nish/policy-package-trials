@@ -1,0 +1,3 @@
+# An outcome needing two joint contributions fails when pride in one blinds care for the other
+
+When a result depends on two contributions that work only together, a defect in either wastes whatever the other supplies, so the result is no better than the weaker of the two. Whoever has invested heavily in one contribution tends to treat that investment as securing the result, and so attends to it while leaving the other unexamined. The neglected contribution then fails, and its failure cancels the value of the prized one, which no amount of cost or quality can rescue. The very pride that makes the first contribution excellent is thus what ensures the outcome fails.

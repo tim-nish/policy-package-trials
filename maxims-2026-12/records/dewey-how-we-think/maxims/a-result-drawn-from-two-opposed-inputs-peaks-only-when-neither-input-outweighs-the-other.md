@@ -1,0 +1,3 @@
+# A result drawn from two opposed inputs peaks only when neither input outweighs the other
+
+When a result depends on two inputs that each work against what the other supplies, an excess of either one spoils the result in its own way. Too much of one leaves the process with nothing to draw on or grip, and too much of the other smothers it or turns it from its aim. The result needs both inputs, and past a certain point each one cancels the other's contribution. The greatest result therefore lies at a balance between them, and moving from that balance toward either extreme loses more than it gains.

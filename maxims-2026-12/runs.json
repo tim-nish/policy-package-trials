@@ -1,0 +1,595 @@
+{
+ "seed": 20270101,
+ "passages_drawn": {
+  "woman-as-decoration": [
+   3,
+   5
+  ],
+  "mahan-sea-power": [
+   2,
+   6
+  ],
+  "dewey-how-we-think": [
+   2,
+   5
+  ]
+ },
+ "runs": [
+  {
+   "id": "01",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "02",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "03",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "04",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "05",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "06",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "07",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "08",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "09",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "10",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "11",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "12",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "13",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "14",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "15",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "16",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "17",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "18",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "19",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "20",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "21",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "22",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "23",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "24",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "25",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "26",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "27",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "28",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "29",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "30",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "31",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "32",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "33",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "34",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "35",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "36",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "37",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "38",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "39",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "40",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "41",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "42",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "43",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "44",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "45",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "46",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "47",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "48",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "49",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "50",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "51",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "52",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "53",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "54",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "55",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "56",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "57",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "58",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "59",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "60",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 2
+  },
+  {
+   "id": "61",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "62",
+   "input": "dewey2",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "63",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "64",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "65",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "66",
+   "input": "wad5",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "67",
+   "input": "mahan6",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "maxim",
+   "repeat": 1
+  },
+  {
+   "id": "68",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "woman-as-decoration",
+   "kind": "maxim",
+   "repeat": 3
+  },
+  {
+   "id": "69",
+   "input": "wad3",
+   "input_from": "woman-as-decoration",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 1
+  },
+  {
+   "id": "70",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "woman-as-decoration",
+   "kind": "lesson",
+   "repeat": 3
+  },
+  {
+   "id": "71",
+   "input": "mahan2",
+   "input_from": "mahan-sea-power",
+   "package": "dewey-how-we-think",
+   "kind": "lesson",
+   "repeat": 2
+  },
+  {
+   "id": "72",
+   "input": "dewey5",
+   "input_from": "dewey-how-we-think",
+   "package": "mahan-sea-power",
+   "kind": "lesson",
+   "repeat": 3
+  }
+ ]
+}

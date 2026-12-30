@@ -1,0 +1,3 @@
+# A harmony-promising arrangement, adopted by a group's leader on trial, directs the members' productive work
+
+When the one in charge of a group adopts an arrangement that promises peace among its members, and adopts it for a fixed term to be dropped if results falter, the members' work comes to run along the lines the arrangement sets. The trial term makes the arrangement easy to accept, because no member is bound to it beyond the term, and it ties the arrangement's survival to what the work produces. The promised peace removes the friction that had wasted the members' effort. Their combined labour therefore flows into output, and that output is what the group gains.

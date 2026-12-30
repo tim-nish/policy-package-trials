@@ -1,0 +1,3 @@
+# A person seeking to improve gains more from a means that suits them than from fighting a stubborn weakness
+
+When a person works to become better at something, relying on a means that suits what they already are brings large gains, while working to remove a weakness that resists change brings only small ones. The suited means draws on a capacity the person already has, so the effort put into it turns readily into improvement. Effort spent on the stubborn weakness is mostly absorbed by its resistance, so little of it reaches the person's performance. The fit between person and means, and not the removal of the weakness, is therefore the stronger source of improvement.

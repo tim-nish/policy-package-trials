@@ -1,0 +1,3 @@
+# A surface treatment applied over a neglected foundation buys appearance at the cost of substance
+
+When a treatment is laid over a foundation, and over whatever keeps that foundation sound, without tending either, it yields the outward result it was chosen for but spoils the deeper quality the work exists to serve. The treatment only adds to what lies beneath it, so it cannot supply what a failing foundation withholds, and it may smother or seal in the very fault it hides. Whoever tends the foundation and what sustains it comes to understand the work from within, and so can be relied upon to devise fitting treatments without outside help.

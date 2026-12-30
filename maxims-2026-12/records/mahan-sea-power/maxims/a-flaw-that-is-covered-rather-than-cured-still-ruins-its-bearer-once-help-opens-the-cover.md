@@ -1,0 +1,3 @@
+# A flaw that is covered rather than cured still ruins its bearer once help opens the cover
+
+When a cover makes a flawed thing seem sound, it leaves the flaw in place and only stands between that flaw and whatever could exploit it. The thing's soundness then depends wholly on the cover holding, and the cover holds only while getting through it is too hard for what threatens the thing. Once something outside the threat, whether intended or not, makes that task easier, the threat can work on the cover itself and reach a flaw beneath it. Because that flaw was never mended, reaching even one is enough to bring the whole thing down, however sound the cover had made it seem.

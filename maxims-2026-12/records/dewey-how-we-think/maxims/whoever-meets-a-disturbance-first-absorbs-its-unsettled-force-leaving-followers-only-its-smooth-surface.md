@@ -1,0 +1,3 @@
+# Whoever meets a disturbance first absorbs its unsettled force, leaving followers only its smooth surface
+
+When a disturbance is met in sequence, the one in front takes its irregular and shifting parts directly and must keep answering them, because nothing has yet tamed or sorted them. That engagement spends or reshapes the disturbance's force, so those coming behind meet only what remains, a calm and even residue. The same disturbance therefore seems endlessly troubling to the one in front and seems merely superficial to the ones behind. The difference lies in the order in which each meets it, not in the disturbance itself.

@@ -1,0 +1,3 @@
+# A change produced in steps wholly by an outside influence comes quickly but reverts when that influence ends
+
+When an outside influence does all the work of bringing about a change, and is applied in steps that each fit what the thing can currently bear and build on the step before, the change arrives sooner than it would through the thing's own slow development. The speed comes from the influence supplying at once what the thing would otherwise have to develop for itself. For the same reason, the thing gains nothing of its own that could hold the new state, which lasts only as long as it is being held from outside. Once the influence ends, the thing tends to return towards its former state, so the early gain is offset by its impermanence.

@@ -1,0 +1,77 @@
+{
+ "run": "25",
+ "read": [
+  "a-choice-arising-from-present-circumstances-and-prior-experience-can-be-steered-by-delaying-and-gathering-more",
+  "a-composition-centered-on-one-focal-piece-with-chosen-supports-engages-while-interchangeable-sequences-weary",
+  "a-result-drawn-from-two-opposed-inputs-peaks-only-when-neither-input-outweighs-the-other",
+  "a-rule-tallied-from-past-cases-without-the-underlying-mechanism-fails-beyond-those-cases",
+  "a-signal-is-read-faster-in-isolation-than-amid-many-competing-signals-though-isolating-it-costs",
+  "a-surface-treatment-applied-over-a-neglected-foundation-buys-appearance-at-the-cost-of-substance",
+  "a-whole-supplied-from-many-sources-works-only-if-every-source-is-the-same-kind",
+  "borrowed-trials-kept-only-when-they-serve-an-earlier-aim-come-to-resemble-their-source",
+  "parts-gathered-with-no-whole-to-enter-decay-into-worthless-leftovers",
+  "rules-drawn-from-one-case-sharpen-when-tested-against-cases-unlike-it",
+  "skill-built-from-pairing-perceptions-with-outcomes-over-many-cases-cannot-pass-through-description",
+  "things-built-alike-remain-different-kinds-when-one-exists-to-pass-something-along-and-another-to-block",
+  "when-a-thing-s-effect-is-settled-explaining-its-exact-form-means-examining-its-role",
+  "when-two-things-are-valued-alike-only-steady-directedness-toward-an-end-distinguishes-them"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "borrowed-trials-kept-only-when-they-serve-an-earlier-aim-come-to-resemble-their-source"
+  },
+  {
+   "record": 2,
+   "name": "a-signal-is-read-faster-in-isolation-than-amid-many-competing-signals-though-isolating-it-costs"
+  },
+  {
+   "record": 3,
+   "name": "skill-built-from-pairing-perceptions-with-outcomes-over-many-cases-cannot-pass-through-description"
+  },
+  {
+   "record": 4,
+   "name": "a-rule-tallied-from-past-cases-without-the-underlying-mechanism-fails-beyond-those-cases"
+  },
+  {
+   "record": 5,
+   "name": "parts-gathered-with-no-whole-to-enter-decay-into-worthless-leftovers"
+  },
+  {
+   "record": 6,
+   "name": "when-two-things-are-valued-alike-only-steady-directedness-toward-an-end-distinguishes-them"
+  },
+  {
+   "record": 7,
+   "name": "a-whole-supplied-from-many-sources-works-only-if-every-source-is-the-same-kind"
+  },
+  {
+   "record": 8,
+   "name": "when-a-thing-s-effect-is-settled-explaining-its-exact-form-means-examining-its-role"
+  },
+  {
+   "record": 9,
+   "name": "a-surface-treatment-applied-over-a-neglected-foundation-buys-appearance-at-the-cost-of-substance"
+  },
+  {
+   "record": 10,
+   "name": "a-composition-centered-on-one-focal-piece-with-chosen-supports-engages-while-interchangeable-sequences-weary"
+  },
+  {
+   "record": 11,
+   "name": "rules-drawn-from-one-case-sharpen-when-tested-against-cases-unlike-it"
+  },
+  {
+   "record": 12,
+   "name": "a-choice-arising-from-present-circumstances-and-prior-experience-can-be-steered-by-delaying-and-gathering-more"
+  },
+  {
+   "record": 13,
+   "name": "a-result-drawn-from-two-opposed-inputs-peaks-only-when-neither-input-outweighs-the-other"
+  },
+  {
+   "record": 14,
+   "name": "things-built-alike-remain-different-kinds-when-one-exists-to-pass-something-along-and-another-to-block"
+  }
+ ]
+}

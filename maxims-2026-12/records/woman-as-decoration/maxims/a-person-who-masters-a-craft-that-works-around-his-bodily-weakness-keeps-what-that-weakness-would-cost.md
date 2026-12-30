@@ -1,0 +1,3 @@
+# A person who masters a craft that works around his bodily weakness keeps what that weakness would cost
+
+When someone knows where his body fails and learns a skill that does the hard part some other way, the task no longer passes through that point of failure. The weakness stays, but it stops deciding the outcome, so the losses it used to force, such as lost rest, warmth, or the work he left untended, no longer happen. With that drain removed, the goal is reached easily, because the skill carries the load the body could not. The gains rest on the skill itself, so they last only as long as he has truly mastered it.

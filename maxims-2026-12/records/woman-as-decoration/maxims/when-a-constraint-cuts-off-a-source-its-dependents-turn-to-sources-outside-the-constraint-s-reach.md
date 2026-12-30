@@ -1,0 +1,3 @@
+# When a constraint cuts off a source, its dependents turn to sources outside the constraint's reach
+
+When a constraint stops a source, those who depended on it don't wait for it to be restored. They look for a replacement the constraint cannot affect. They skip other sources under the same constraint, because those would fail them just as the first did. Once an unaffected source is found, later seekers converge on it as well. They often reach it through openings the cut-off source had already made, since what the constraint halted was the source's own activity and not the paths it had created.

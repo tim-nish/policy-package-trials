@@ -1,0 +1,3 @@
+# A sign of an unknown fact justifies belief only when the believer examines it
+
+When several signs each point toward a fact that cannot be observed directly, only the sign the believer actually examines can justify accepting that fact. A sign warrants a conclusion through its connection to the fact, such as its source, its form, or the method that produced it. Only by examining that connection can the believer judge whether the sign is reliable. A sign left unexamined therefore gives no grounds for belief, however strongly it points to the fact. It leaves the fact neither accepted nor rejected.

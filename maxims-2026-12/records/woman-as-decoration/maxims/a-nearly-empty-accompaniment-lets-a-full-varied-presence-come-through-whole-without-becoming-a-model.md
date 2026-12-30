@@ -1,0 +1,3 @@
+# A nearly empty accompaniment lets a full, varied presence come through whole, without becoming a model
+
+When something holding almost nothing is set beside something holding a great deal, the full one registers completely, because the near-empty one has nothing to add that could compete with or mask it. Its whole usefulness lies in that emptiness, so it can only serve as support. It gives nothing worth copying and so is never a pattern to imitate. Being a good support and being a good model are therefore separate roles. The emptiness that makes something ideal for the first role is the same thing that keeps it out of the second.

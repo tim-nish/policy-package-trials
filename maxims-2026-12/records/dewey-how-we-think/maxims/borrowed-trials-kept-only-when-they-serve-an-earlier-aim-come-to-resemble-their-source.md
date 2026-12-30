@@ -1,0 +1,3 @@
+# Borrowed trials kept only when they serve an earlier aim come to resemble their source
+
+When someone holds an aim formed beforehand and draws trial moves from something that already meets that aim under the same conditions, each trial is kept or dropped only by whether it serves the aim. The conditions that let the source succeed are the conditions that reward or punish the trials, so the selection keeps what works for the source and discards what does not. The likeness that results is produced by the aim's filtering under shared conditions, not by any intent to copy. The same filter, applied to moves taken from the same successful source, yields a matching outcome.

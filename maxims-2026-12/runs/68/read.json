@@ -1,0 +1,87 @@
+{
+ "run": "68",
+ "read": [
+  "a-line-that-has-always-halted-a-moving-thing-gives-way-once-the-push-grows-strong-enough",
+  "a-maturing-thing-kept-in-constant-company-and-touched-only-by-sanctioned-means-grows-its-own-sturdiness",
+  "a-plan-settled-without-the-one-who-knows-its-hazard-fails-however-strong-its-favoring-force",
+  "a-push-on-a-loose-mass-from-its-far-side-closes-its-inner-gaps-while-driving-it-nearer",
+  "a-resource-made-fully-ready-in-advance-lets-its-holder-meet-sudden-need-without-delay",
+  "a-thing-pulled-two-opposite-ways-by-rival-attractions-settles-between-them-reaching-neither",
+  "a-weak-thing-set-beside-a-dominant-one-is-absorbed-while-a-strong-one-gains",
+  "an-act-chosen-by-a-single-cue-for-one-purpose-carries-effects-that-purpose-never-screened",
+  "an-act-fitted-to-the-conditions-it-will-meet-yields-the-most-it-can",
+  "an-activity-limited-by-a-constraint-recovers-when-the-constraint-loosens-and-then-loosens-it-further",
+  "an-advantage-built-on-familiar-ground-vanishes-when-its-holder-steps-beyond-that-ground",
+  "an-outcome-needing-two-joint-contributions-fails-when-pride-in-one-blinds-care-for-the-other",
+  "for-any-movement-between-two-refuges-once-past-the-middle-going-forward-costs-less-than-going-back",
+  "protection-built-into-something-from-its-making-brings-visible-quality-and-later-resilience",
+  "when-a-constraint-cuts-off-a-source-its-dependents-turn-to-sources-outside-the-constraint-s-reach",
+  "when-conditions-govern-the-outcome-method-fitted-to-them-outweighs-greater-strength-applied-without-heed"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "a-resource-made-fully-ready-in-advance-lets-its-holder-meet-sudden-need-without-delay"
+  },
+  {
+   "record": 2,
+   "name": "a-thing-pulled-two-opposite-ways-by-rival-attractions-settles-between-them-reaching-neither"
+  },
+  {
+   "record": 3,
+   "name": "a-push-on-a-loose-mass-from-its-far-side-closes-its-inner-gaps-while-driving-it-nearer"
+  },
+  {
+   "record": 4,
+   "name": "a-line-that-has-always-halted-a-moving-thing-gives-way-once-the-push-grows-strong-enough"
+  },
+  {
+   "record": 5,
+   "name": "for-any-movement-between-two-refuges-once-past-the-middle-going-forward-costs-less-than-going-back"
+  },
+  {
+   "record": 6,
+   "name": "a-weak-thing-set-beside-a-dominant-one-is-absorbed-while-a-strong-one-gains"
+  },
+  {
+   "record": 7,
+   "name": "an-act-chosen-by-a-single-cue-for-one-purpose-carries-effects-that-purpose-never-screened"
+  },
+  {
+   "record": 8,
+   "name": "an-advantage-built-on-familiar-ground-vanishes-when-its-holder-steps-beyond-that-ground"
+  },
+  {
+   "record": 9,
+   "name": "protection-built-into-something-from-its-making-brings-visible-quality-and-later-resilience"
+  },
+  {
+   "record": 10,
+   "name": "a-plan-settled-without-the-one-who-knows-its-hazard-fails-however-strong-its-favoring-force"
+  },
+  {
+   "record": 11,
+   "name": "when-a-constraint-cuts-off-a-source-its-dependents-turn-to-sources-outside-the-constraint-s-reach"
+  },
+  {
+   "record": 12,
+   "name": "an-act-fitted-to-the-conditions-it-will-meet-yields-the-most-it-can"
+  },
+  {
+   "record": 13,
+   "name": "when-conditions-govern-the-outcome-method-fitted-to-them-outweighs-greater-strength-applied-without-heed"
+  },
+  {
+   "record": 14,
+   "name": "an-activity-limited-by-a-constraint-recovers-when-the-constraint-loosens-and-then-loosens-it-further"
+  },
+  {
+   "record": 15,
+   "name": "an-outcome-needing-two-joint-contributions-fails-when-pride-in-one-blinds-care-for-the-other"
+  },
+  {
+   "record": 16,
+   "name": "a-maturing-thing-kept-in-constant-company-and-touched-only-by-sanctioned-means-grows-its-own-sturdiness"
+  }
+ ]
+}

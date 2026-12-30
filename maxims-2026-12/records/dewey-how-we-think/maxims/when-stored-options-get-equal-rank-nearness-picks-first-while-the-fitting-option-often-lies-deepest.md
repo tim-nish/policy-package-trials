@@ -1,0 +1,3 @@
+# When stored options get equal rank, nearness picks first, while the fitting option often lies deepest
+
+A chooser who ranks no stored option above the others has no measure of fitness to guide the choice, so ease of reach decides what is taken first. Placement in a store follows convenience and habit, not suitability to the present aim. Specialized items, needed only for particular aims, tend to be pushed to the back or bottom while general items stay within reach. So the nearest option draws the first attempt and often fails, and the option that meets the aim is often the one hardest to reach.

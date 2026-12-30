@@ -1,0 +1,3 @@
+# When outside authority resets a group's criteria, the group adopts an exemplar and expels misfits as traitors
+
+When an authority beyond a selecting body changes the criteria by which it chooses, the body must make the new standard concrete. It does so by taking up a single exemplar that embodies the standard and against which every member can be measured. Measured this way, a member whose practice departs from the exemplar stands out as unsuitable. And because conformity to the standard has now become what membership means, the body reads that departure as disloyalty and casts the member out, which also shows the group's commitment to its new standard.

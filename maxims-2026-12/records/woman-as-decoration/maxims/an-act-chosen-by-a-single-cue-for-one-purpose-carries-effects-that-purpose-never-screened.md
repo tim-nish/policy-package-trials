@@ -1,0 +1,3 @@
+# An act chosen by a single cue for one purpose carries effects that purpose never screened
+
+When an agent picks what to act on by one cue, the cue sorts candidates only by the feature that serves its purpose, and leaves every other feature of the chosen thing unexamined. Acting on that thing still changes it in the world, and the change spreads through all its features and surroundings, not just the one the cue picked out. So the act produces consequences beyond the purpose. The agent neither sought these consequences nor guarded against them, because nothing in its choice ever took account of them.

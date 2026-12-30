@@ -1,0 +1,3 @@
+# A form that meets several distinct pressures at once, around a purposeful core, keeps serving its end
+
+When something must do its work amid several pressures that arise independently, any one pressure left unmet can end that work, so the form lasts only if it answers all of them together. Separate answers can work against one another unless an inner component with a definite purpose ties them together, bearing or spreading the load so that meeting one pressure does not weaken the defence against another. With every pressure met and the core holding the responses in concert, nothing is left that can undo the form, and so it goes on doing what it is for.

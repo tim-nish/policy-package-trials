@@ -1,0 +1,3 @@
+# A bare framework mastered before its details keeps a confusing, easily forgotten whole navigable
+
+When something is disorienting and slips readily from memory, learning a sparse framework of it until it comes unprompted, with the details left out for the time being, usually lets a person find their way through the whole. Because the framework is learned alone, attention is not divided and the few parts become firm. Each detail that comes later then has a fixed place to attach to, so it is taken in with little effort and is held by what is already secure. The person can therefore always place themselves by the framework, where someone without it would lose both the details and the way they connect.

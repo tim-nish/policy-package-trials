@@ -1,0 +1,5 @@
+# The situation
+The author states that the use of jewelry as colour and line does not depend on its worth. The author compares the selection of jewels to the selection of pictures for the colour scheme of a room. The author advises a woman with a green gown to wear semi-precious stones rather than her rubies. The author advises planning a gown around becoming rubies, with attention to their shade and setting. The author describes a yearly charity bazaar in Vienna where ladies of the Austro-Hungarian court sold goods wearing their family jewels. The author finds that the Oriental combining of stones in those jewels seems incongruous to western Europeans and Americans. The author names the Princess Metternich as the most beautiful woman present on one such occasion. The author closes with a single rule for inherited and new jewels: they must harmonise with a designed costume or be the sole decoration against costumes planned for them.
+
+# The question
+I am a woman with a green gown and a set of rubies, and I am choosing what to wear. Should I wear the rubies with this gown, choose other stones, or have another gown made?

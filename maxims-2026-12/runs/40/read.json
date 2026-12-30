@@ -1,0 +1,127 @@
+{
+ "run": "40",
+ "read": [
+  "a-bare-framework-mastered-before-its-details-keeps-a-confusing-easily-forgotten-whole-navigable",
+  "a-broad-claim-that-one-thing-serves-another-convinces-only-when-its-hidden-working-is-seen-up-close",
+  "a-capacity-instilled-by-a-formative-aid-still-serves-well-after-that-aid-is-lost-unreplaced",
+  "a-change-produced-in-steps-wholly-by-an-outside-influence-comes-quickly-but-reverts-when-that-influence-ends",
+  "a-group-rich-in-one-strength-gains-a-missing-skill-once-its-laggards-have-reason-to-learn",
+  "a-help-adopted-because-it-seems-easy-to-give-up-can-become-hard-to-give-up",
+  "a-learner-who-absorbs-a-mentor-s-distaste-for-a-method-gains-mastery-elsewhere-and-dependence-on-others",
+  "a-means-more-pleasant-and-simpler-than-its-alternative-keeps-its-users-despite-threats-to-it",
+  "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness",
+  "a-remedy-aimed-mainly-at-one-fault-lessens-that-fault-but-cannot-alone-secure-the-outcome",
+  "a-resource-one-did-not-make-serves-reliably-when-true-understanding-affinity-and-skilful-direction-meet",
+  "a-state-raised-by-outside-support-falls-back-if-support-ends-before-it-can-sustain-itself",
+  "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false",
+  "a-stopping-rule-adopted-without-checking-it-against-the-purpose-can-end-an-effort-too-early",
+  "a-substitute-chosen-for-its-nearness-and-left-untested-tends-to-undermine-the-purpose-it-serves",
+  "a-trait-holds-under-a-later-strain-only-if-it-was-already-firm-before-that-strain",
+  "an-indispensable-expert-who-personally-takes-on-an-exposing-task-can-soon-leave-learners-only-an-example",
+  "however-reliably-a-privately-felt-state-drives-its-bearer-others-can-inspect-only-its-public-remedy",
+  "knowledge-from-a-known-case-holds-in-a-new-one-where-a-different-source-meets-the-same-need",
+  "optional-practice-engages-people-more-when-they-are-urged-to-change-than-when-told-to-stay",
+  "relief-from-an-enveloping-deprivation-is-easily-embraced-and-overrated-which-hides-what-it-lacks",
+  "things-chosen-for-how-they-please-in-mild-conditions-mostly-fail-in-severe-ones-and-are-discarded",
+  "whatever-belongs-to-two-domains-is-neglected-by-both-sides-when-each-side-shuns-the-other-s-domain",
+  "work-shaped-by-something-uniform-teaches-widely-while-work-shaped-by-something-variable-mainly-strengthens-the-worker"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "a-capacity-instilled-by-a-formative-aid-still-serves-well-after-that-aid-is-lost-unreplaced"
+  },
+  {
+   "record": 2,
+   "name": "a-change-produced-in-steps-wholly-by-an-outside-influence-comes-quickly-but-reverts-when-that-influence-ends"
+  },
+  {
+   "record": 3,
+   "name": "work-shaped-by-something-uniform-teaches-widely-while-work-shaped-by-something-variable-mainly-strengthens-the-worker"
+  },
+  {
+   "record": 4,
+   "name": "an-indispensable-expert-who-personally-takes-on-an-exposing-task-can-soon-leave-learners-only-an-example"
+  },
+  {
+   "record": 5,
+   "name": "a-group-rich-in-one-strength-gains-a-missing-skill-once-its-laggards-have-reason-to-learn"
+  },
+  {
+   "record": 6,
+   "name": "a-state-raised-by-outside-support-falls-back-if-support-ends-before-it-can-sustain-itself"
+  },
+  {
+   "record": 7,
+   "name": "a-learner-who-absorbs-a-mentor-s-distaste-for-a-method-gains-mastery-elsewhere-and-dependence-on-others"
+  },
+  {
+   "record": 8,
+   "name": "a-bare-framework-mastered-before-its-details-keeps-a-confusing-easily-forgotten-whole-navigable"
+  },
+  {
+   "record": 9,
+   "name": "a-statement-carried-between-two-things-on-a-striking-likeness-alone-can-turn-out-false"
+  },
+  {
+   "record": 10,
+   "name": "a-person-seeking-to-improve-gains-more-from-a-means-that-suits-them-than-from-fighting-a-stubborn-weakness"
+  },
+  {
+   "record": 11,
+   "name": "relief-from-an-enveloping-deprivation-is-easily-embraced-and-overrated-which-hides-what-it-lacks"
+  },
+  {
+   "record": 12,
+   "name": "a-substitute-chosen-for-its-nearness-and-left-untested-tends-to-undermine-the-purpose-it-serves"
+  },
+  {
+   "record": 13,
+   "name": "knowledge-from-a-known-case-holds-in-a-new-one-where-a-different-source-meets-the-same-need"
+  },
+  {
+   "record": 14,
+   "name": "things-chosen-for-how-they-please-in-mild-conditions-mostly-fail-in-severe-ones-and-are-discarded"
+  },
+  {
+   "record": 15,
+   "name": "a-resource-one-did-not-make-serves-reliably-when-true-understanding-affinity-and-skilful-direction-meet"
+  },
+  {
+   "record": 16,
+   "name": "optional-practice-engages-people-more-when-they-are-urged-to-change-than-when-told-to-stay"
+  },
+  {
+   "record": 17,
+   "name": "a-broad-claim-that-one-thing-serves-another-convinces-only-when-its-hidden-working-is-seen-up-close"
+  },
+  {
+   "record": 18,
+   "name": "a-means-more-pleasant-and-simpler-than-its-alternative-keeps-its-users-despite-threats-to-it"
+  },
+  {
+   "record": 19,
+   "name": "however-reliably-a-privately-felt-state-drives-its-bearer-others-can-inspect-only-its-public-remedy"
+  },
+  {
+   "record": 20,
+   "name": "whatever-belongs-to-two-domains-is-neglected-by-both-sides-when-each-side-shuns-the-other-s-domain"
+  },
+  {
+   "record": 21,
+   "name": "a-stopping-rule-adopted-without-checking-it-against-the-purpose-can-end-an-effort-too-early"
+  },
+  {
+   "record": 22,
+   "name": "a-help-adopted-because-it-seems-easy-to-give-up-can-become-hard-to-give-up"
+  },
+  {
+   "record": 23,
+   "name": "a-remedy-aimed-mainly-at-one-fault-lessens-that-fault-but-cannot-alone-secure-the-outcome"
+  },
+  {
+   "record": 24,
+   "name": "a-trait-holds-under-a-later-strain-only-if-it-was-already-firm-before-that-strain"
+  }
+ ]
+}

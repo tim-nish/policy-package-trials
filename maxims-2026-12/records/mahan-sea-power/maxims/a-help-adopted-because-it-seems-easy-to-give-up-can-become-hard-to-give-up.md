@@ -1,0 +1,3 @@
+# A help adopted because it seems easy to give up can become hard to give up
+
+When people believe that a help can be dropped at any time, taking it up seems to commit them to nothing, so neither they nor those around them see a reason to guard against its use. The belief therefore removes the caution that might have limited the use, and the use repeats unchecked. Each repetition makes the help more a part of how the person manages and going without it less so, while the way out, never taken, goes on looking open. The ease of leaving that made the help seem safe to adopt can thus be lost through the very use it encouraged.

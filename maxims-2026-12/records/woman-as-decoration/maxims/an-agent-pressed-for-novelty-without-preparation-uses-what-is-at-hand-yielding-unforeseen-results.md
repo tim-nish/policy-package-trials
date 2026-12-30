@@ -1,0 +1,3 @@
+# An agent pressed for novelty without preparation uses what is at hand, yielding unforeseen results
+
+When an agent must produce something new on demand and has nothing prepared, it cannot select a resource for its fitness to the task and so takes whatever is nearest, chosen only because it is available. Because no expectation guided that choice, the resource is put to a use that no one anticipated, and the properties it brings into play were never weighed beforehand. Those unweighed properties are what produce the outcome, so the result is one that no plan could have aimed at. Some of these results prove valuable enough to become established practice.

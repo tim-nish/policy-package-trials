@@ -1,0 +1,3 @@
+# Frequent checks by someone invested in an outcome make the work it depends on more skilful
+
+When a person who longs for an outcome checks, again and again at short intervals, the work of another on which that outcome depends, the one doing that work grows more skilful at it. Each check brings the work under the eye of someone who cares how it turns out, so faults show while they are still fresh and the doer has reason to attend to them. Because the checks come close together, each correction is soon tested and refined before careless habits can settle, and the small adjustments build into steady, precise work.

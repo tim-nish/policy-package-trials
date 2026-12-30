@@ -1,0 +1,3 @@
+# Evidence against a hoped-for outcome survives only when someone uninvested collects it where it appears
+
+A person whose hopes or stake ride on an outcome is moved to dismiss each sign of its failure and to forget it, so the signs scatter and none weighs on judgment. Someone without that stake has no motive to look away, and by gathering every sign at the place where it shows up, they keep the signs from being lost before anyone looks at them. The gathered signs then form a single body whose bulk shows a failure that no lone instance could. The collection serves the outcome's true good, because it gives the invested person the knowledge their own investment would have led them to discard.

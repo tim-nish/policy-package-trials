@@ -1,0 +1,3 @@
+# Only a practitioner who has deeply mastered a customary resource can profitably set it aside for the unexpected
+
+A practitioner who has thoroughly absorbed a customary resource can leave it out at little risk when circumstances turn unusual, and gains from the omission by responding to what those circumstances offer. The omission pays because the customary resource, if used, would cover over or crowd out the unusual thing, while its absence leaves room to answer that thing on its own terms. The omission is safe because deep mastery stays with the practitioner and keeps the work sure even when the resource itself is absent. One who lacks that mastery has nothing to steady the work once the resource is gone, so the same omission should not be expected of them.

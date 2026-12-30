@@ -1,0 +1,3 @@
+# When a choice waits on one unknown quantity, that quantity steers both action and inquiry
+
+When someone holds material that could go several ways and refuses to choose arbitrarily, the choice comes to rest on a single quantity that must first be settled. Because that quantity is what the outcome turns on, every portion is treated according to what it reveals or implies about that value. The same quantity also shows where its value is still uncertain, so it decides which portions need further sampling as well. Handling and sampling are thus governed by one figure, since both serve to fix the value the decision depends on.

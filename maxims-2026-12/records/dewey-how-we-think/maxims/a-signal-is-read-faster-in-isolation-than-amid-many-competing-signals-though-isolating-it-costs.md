@@ -1,0 +1,3 @@
+# A signal is read faster in isolation than amid many competing signals, though isolating it costs
+
+When a signal is mixed in with many others, the observer must pick it out of their combined effect. This is often impossible, because every other source can explain the same effect. If the competing sources are removed, whatever change remains can come only from the one signal left, so a single clean observation settles what long mixed observation could not. Ordinary activity is exactly what produces the competing sources, so isolation never arrives by itself. It must be made by halting that activity, and the activity halted is the price paid.

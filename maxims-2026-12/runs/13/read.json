@@ -1,0 +1,42 @@
+{
+ "run": "13",
+ "read": [
+  "a-body-trained-to-hold-controlled-posture-acts-at-once-since-none-of-its-preparation-is-left-to-the-moment",
+  "beauty-that-comes-of-art-is-attained-only-through-conscious-and-directed-effort",
+  "clothes-chosen-for-fashion-over-suitability-to-an-occasion-fail-the-wearer-when-the-occasion-comes",
+  "pressing-necessity-brings-out-abilities-in-people-that-ordinary-times-leave-untried",
+  "upheavals-of-war-or-revolution-make-public-taste-turn-toward-simplicity-in-dress-and-furnishing",
+  "what-one-country-s-circumstances-show-about-people-holds-only-for-that-country",
+  "when-war-cuts-off-a-region-s-output-designers-seek-inspiration-in-distant-older-traditions"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "what-one-country-s-circumstances-show-about-people-holds-only-for-that-country"
+  },
+  {
+   "record": 2,
+   "name": "clothes-chosen-for-fashion-over-suitability-to-an-occasion-fail-the-wearer-when-the-occasion-comes"
+  },
+  {
+   "record": 3,
+   "name": "beauty-that-comes-of-art-is-attained-only-through-conscious-and-directed-effort"
+  },
+  {
+   "record": 4,
+   "name": "pressing-necessity-brings-out-abilities-in-people-that-ordinary-times-leave-untried"
+  },
+  {
+   "record": 5,
+   "name": "a-body-trained-to-hold-controlled-posture-acts-at-once-since-none-of-its-preparation-is-left-to-the-moment"
+  },
+  {
+   "record": 6,
+   "name": "upheavals-of-war-or-revolution-make-public-taste-turn-toward-simplicity-in-dress-and-furnishing"
+  },
+  {
+   "record": 7,
+   "name": "when-war-cuts-off-a-region-s-output-designers-seek-inspiration-in-distant-older-traditions"
+  }
+ ]
+}

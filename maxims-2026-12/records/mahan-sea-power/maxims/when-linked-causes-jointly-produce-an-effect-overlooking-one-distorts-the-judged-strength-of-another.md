@@ -1,0 +1,3 @@
+# When linked causes jointly produce an effect, overlooking one distorts the judged strength of another
+
+When two causes are tied together and both shape one effect, anyone who judges the strength of one from that effect while overlooking the other will misjudge it. Because the causes are tied, the overlooked one is present along with the one being judged, so its contribution does not stand apart but is credited to the cause that was noticed. The judged cause therefore seems stronger than it is when the overlooked one pushes the effect the same way, and weaker when it pushes the opposite way. Without the tie, the overlooked cause would not vary with the noticed one, and missing it would not slant the reading in this way.

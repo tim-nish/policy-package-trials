@@ -1,0 +1,3 @@
+# Where only one party displays insignia of an institution, that party takes what the other yields
+
+Insignia of rank are granted by an institution, and displaying them shows that the institution's power to enforce stands behind the holder's demands. A party with no such insignia has no comparable backing for any counterclaim, so refusing would mean facing that institution's force alone. Because the exchange is lopsided in backing, it runs in one direction: the bearer of the insignia asks and collects, and the unmarked party gives up what is asked. The insignia therefore reliably show, before the exchange happens, which side will gain and which will lose.

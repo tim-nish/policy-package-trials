@@ -1,0 +1,3 @@
+# A device given no stated purpose imposes its fixed output instead of the needed result
+
+A device whose purpose is never conveyed can act only on its fixed settings, and it measures nothing but its own adherence to them. It therefore delivers its set output regardless of whether what receives it can take it. When the receiver is already saturated or cannot discharge the excess, that output accumulates and produces a different outcome in place of the one that was needed. The failure comes from the unstated purpose, since a purpose is the only thing that would make the device attend to the result rather than to its settings.

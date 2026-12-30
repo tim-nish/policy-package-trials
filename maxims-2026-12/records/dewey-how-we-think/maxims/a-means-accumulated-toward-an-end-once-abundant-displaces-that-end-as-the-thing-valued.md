@@ -1,0 +1,3 @@
+# A means accumulated toward an end, once abundant, displaces that end as the thing valued
+
+When someone gathers a means in order to exchange it for some end, and the means piles up while the exchange is put off, the holder comes to value the means for itself and gives up the end. Through long accumulation, the means becomes present, visible and already possessed, and tending it becomes the holder's daily satisfaction, while the end stays absent and merely imagined. Gaining the end now requires giving up the heap the holder has come to cherish, so the exchange feels like a loss rather than a fulfillment. The more abundant the means grows, the more there is to lose by spending it, and the end slips away.

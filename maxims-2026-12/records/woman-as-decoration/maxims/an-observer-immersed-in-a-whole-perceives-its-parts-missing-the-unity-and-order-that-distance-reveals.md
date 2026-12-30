@@ -1,0 +1,3 @@
+# An observer immersed in a whole perceives its parts, missing the unity and order that distance reveals
+
+A perceiver inside a whole is swamped by the many nearby parts, and their closeness and number fill its senses with detail and noise. Unity and recurring order are features of the whole taken together, so they cannot be found in any single part. A remote perceiver with only scant contact receives a thinned, averaged signal in which the particulars drop out, and what remains is the whole's general character and its repeating pattern. For this reason immersion conceals the very kind and rhythm that a distant, sparse perception picks up with ease.

@@ -1,0 +1,3 @@
+# Whatever belongs to two domains is neglected by both sides when each side shuns the other's domain
+
+When something belongs partly to each of two domains, and those attached to either domain shun the other, both sides leave it unattended. Each side meets in it the part that belongs to the shunned domain, and that part is enough to turn them away even though the rest lies within their own. Because the two aversions mirror each other, the side that might have made up for one neglect commits the other. The very membership in both domains that could have earned it attention from two sides therefore earns it attention from neither.

@@ -1,0 +1,3 @@
+# An indispensable expert who personally takes on an exposing task can soon leave learners only an example
+
+When someone whose skill no one else can replace personally takes on a task that places them within reach of an isolating event, that event can quickly cut them off from those who rely on them. Advice and correction must pass from expert to learner as the need arises, so they stop when contact is lost, and no one else can supply them. An example asks nothing further of the expert: it can be followed wherever it can still be seen or remembered. The learner therefore loses the expert's active help and is left only with what the expert does or has done, to be imitated.

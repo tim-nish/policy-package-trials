@@ -1,0 +1,3 @@
+# A habitual process that meets no resistance hardly reveals itself, however visibly it changes other things
+
+A process that runs smoothly by habit, and meets nothing that tests it, gives hardly any sign of itself or its condition, even while it visibly changes what it acts on. This is because a process shows itself chiefly where something resists it, since strain against an obstacle is what produces a sign that can be noticed and read. The change it works does not make up for the missing sign, because that change appears in the thing acted on and shows that thing's new state, not the running of the process behind it.

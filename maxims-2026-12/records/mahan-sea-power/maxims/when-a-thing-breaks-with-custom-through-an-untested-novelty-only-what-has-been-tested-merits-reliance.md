@@ -1,0 +1,3 @@
+# When a thing breaks with custom through an untested novelty, only what has been tested merits reliance
+
+A claim can guide or inform only as far as trial has borne it out, and a departure from custom does not change which claims have been tried. When a thing departs from custom through a novelty that has scarcely been tested, the novelty can offer no dependable guidance, while older findings proven by repeated trial keep their support and so remain useful to the thing despite the break. The same lack of proof means that nothing yet shows what lies hidden within the thing, so any account of its interior given without evidence remains mere assertion.

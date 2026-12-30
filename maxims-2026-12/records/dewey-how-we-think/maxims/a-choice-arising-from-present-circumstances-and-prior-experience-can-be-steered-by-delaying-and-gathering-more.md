@@ -1,0 +1,3 @@
+# A choice arising from present circumstances and prior experience can be steered by delaying and gathering more
+
+When a first pick springs from the meeting of what lies before someone and what they bring to it, it is formed in the moment, so nothing settled beforehand can vouch for it. Because the pick is produced by that meeting rather than fixed in advance, changing either side of the meeting changes what it yields. Withholding commitment while gathering more of what lies before one and reshaping how it is arranged therefore alters the material the choice arises from, and so steers which pick emerges.

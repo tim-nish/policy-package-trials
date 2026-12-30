@@ -1,0 +1,3 @@
+# A claim's elaborate telling earns assent, but only its predicted outcomes, all arriving, warrant acting on it
+
+A claim that foretells particular happenings can be told at length, linked to many surrounding matters, and that fullness makes listeners warm to it. But the telling is something the teller supplies, so it shows only how well the claim can be spoken, not whether the world behaves as it says. Whether the claim is worth staking something on depends on what it predicts, and that is tested only when the predicted happenings come, each one as foretold and none missing. Until then, one who must act on the claim rightly holds back however persuasive the telling; once the predictions are met in full, acting on it is warranted.

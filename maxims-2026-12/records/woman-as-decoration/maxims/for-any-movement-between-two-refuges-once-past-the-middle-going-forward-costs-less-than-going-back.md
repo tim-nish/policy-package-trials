@@ -1,0 +1,3 @@
+# For any movement between two refuges, once past the middle, going forward costs less than going back
+
+When the cost of reaching safety grows with the distance still to cover, the only thing that decides between the two ends is where the mover now stands. Past the middle, the end ahead is closer than the end behind, so finishing costs less than retreating. Load, size, reserves, season, or hour may raise or lower the cost of every step, but they weigh on both directions alike, so they change how much either option costs without changing which costs less. For the same reason, it does not matter which end the mover started from: the distance already travelled is spent, and only the distance remaining counts.

@@ -1,0 +1,3 @@
+# Supporting cases persuade only when everything but one shared feature varies among them
+
+A claim that some feature produces an outcome is credible only when the cases offered for it rule out rival explanations. When the cases share many features, any of those features could account for the outcome, so the evidence cannot show what does the work and a doubter has reason to withhold assent. When the cases differ in everything except one feature, each rival is eliminated by some case in which it is absent while the outcome persists. That variation therefore both earns the claim belief and identifies the single feature on which it depends.

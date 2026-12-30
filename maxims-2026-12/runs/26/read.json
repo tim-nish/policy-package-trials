@@ -1,0 +1,77 @@
+{
+ "run": "26",
+ "read": [
+  "a-line-that-has-always-halted-a-moving-thing-gives-way-once-the-push-grows-strong-enough",
+  "a-plan-settled-without-the-one-who-knows-its-hazard-fails-however-strong-its-favoring-force",
+  "a-push-on-a-loose-mass-from-its-far-side-closes-its-inner-gaps-while-driving-it-nearer",
+  "a-resource-made-fully-ready-in-advance-lets-its-holder-meet-sudden-need-without-delay",
+  "a-thing-pulled-two-opposite-ways-by-rival-attractions-settles-between-them-reaching-neither",
+  "a-weak-thing-set-beside-a-dominant-one-is-absorbed-while-a-strong-one-gains",
+  "an-act-chosen-by-a-single-cue-for-one-purpose-carries-effects-that-purpose-never-screened",
+  "an-act-fitted-to-the-conditions-it-will-meet-yields-the-most-it-can",
+  "an-advantage-built-on-familiar-ground-vanishes-when-its-holder-steps-beyond-that-ground",
+  "an-outcome-needing-two-joint-contributions-fails-when-pride-in-one-blinds-care-for-the-other",
+  "for-any-movement-between-two-refuges-once-past-the-middle-going-forward-costs-less-than-going-back",
+  "reserves-kept-untouched-in-a-busy-workplace-look-like-clutter-yet-testify-to-past-success",
+  "when-a-constraint-cuts-off-a-source-its-dependents-turn-to-sources-outside-the-constraint-s-reach",
+  "when-conditions-govern-the-outcome-method-fitted-to-them-outweighs-greater-strength-applied-without-heed"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "an-outcome-needing-two-joint-contributions-fails-when-pride-in-one-blinds-care-for-the-other"
+  },
+  {
+   "record": 2,
+   "name": "an-act-chosen-by-a-single-cue-for-one-purpose-carries-effects-that-purpose-never-screened"
+  },
+  {
+   "record": 3,
+   "name": "a-line-that-has-always-halted-a-moving-thing-gives-way-once-the-push-grows-strong-enough"
+  },
+  {
+   "record": 4,
+   "name": "when-a-constraint-cuts-off-a-source-its-dependents-turn-to-sources-outside-the-constraint-s-reach"
+  },
+  {
+   "record": 5,
+   "name": "a-plan-settled-without-the-one-who-knows-its-hazard-fails-however-strong-its-favoring-force"
+  },
+  {
+   "record": 6,
+   "name": "reserves-kept-untouched-in-a-busy-workplace-look-like-clutter-yet-testify-to-past-success"
+  },
+  {
+   "record": 7,
+   "name": "a-thing-pulled-two-opposite-ways-by-rival-attractions-settles-between-them-reaching-neither"
+  },
+  {
+   "record": 8,
+   "name": "a-resource-made-fully-ready-in-advance-lets-its-holder-meet-sudden-need-without-delay"
+  },
+  {
+   "record": 9,
+   "name": "for-any-movement-between-two-refuges-once-past-the-middle-going-forward-costs-less-than-going-back"
+  },
+  {
+   "record": 10,
+   "name": "a-weak-thing-set-beside-a-dominant-one-is-absorbed-while-a-strong-one-gains"
+  },
+  {
+   "record": 11,
+   "name": "an-advantage-built-on-familiar-ground-vanishes-when-its-holder-steps-beyond-that-ground"
+  },
+  {
+   "record": 12,
+   "name": "a-push-on-a-loose-mass-from-its-far-side-closes-its-inner-gaps-while-driving-it-nearer"
+  },
+  {
+   "record": 13,
+   "name": "an-act-fitted-to-the-conditions-it-will-meet-yields-the-most-it-can"
+  },
+  {
+   "record": 14,
+   "name": "when-conditions-govern-the-outcome-method-fitted-to-them-outweighs-greater-strength-applied-without-heed"
+  }
+ ]
+}

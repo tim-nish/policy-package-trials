@@ -1,0 +1,82 @@
+{
+ "run": "38",
+ "read": [
+  "a-quality-of-experience-becomes-a-distinct-feature-only-when-needed-to-clarify-something-puzzling",
+  "a-question-to-be-answered-steers-which-suggestions-a-thinker-tests-and-which-facts-are-sought",
+  "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry",
+  "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short",
+  "beliefs-absorbed-in-childhood-without-notice-come-to-be-treated-as-unquestionable-standards-of-truth",
+  "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal",
+  "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases",
+  "examining-facts-more-widely-and-in-finer-detail-changes-which-explanations-come-to-mind",
+  "qualities-of-sense-and-feeling-are-learned-only-by-direct-experience-not-by-words",
+  "reading-present-facts-as-signs-of-absent-ones-makes-foresight-and-deliberate-planning-possible",
+  "reasoning-can-make-an-idea-rich-and-plausible-yet-only-matching-observations-establish-its-validity",
+  "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence",
+  "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it",
+  "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully",
+  "vague-ideas-escape-testing-because-they-hide-mixed-meanings-and-silent-substitutions"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence"
+  },
+  {
+   "record": 2,
+   "name": "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully"
+  },
+  {
+   "record": 3,
+   "name": "qualities-of-sense-and-feeling-are-learned-only-by-direct-experience-not-by-words"
+  },
+  {
+   "record": 4,
+   "name": "a-quality-of-experience-becomes-a-distinct-feature-only-when-needed-to-clarify-something-puzzling"
+  },
+  {
+   "record": 5,
+   "name": "vague-ideas-escape-testing-because-they-hide-mixed-meanings-and-silent-substitutions"
+  },
+  {
+   "record": 6,
+   "name": "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short"
+  },
+  {
+   "record": 7,
+   "name": "reasoning-can-make-an-idea-rich-and-plausible-yet-only-matching-observations-establish-its-validity"
+  },
+  {
+   "record": 8,
+   "name": "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases"
+  },
+  {
+   "record": 9,
+   "name": "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry"
+  },
+  {
+   "record": 10,
+   "name": "beliefs-absorbed-in-childhood-without-notice-come-to-be-treated-as-unquestionable-standards-of-truth"
+  },
+  {
+   "record": 11,
+   "name": "reading-present-facts-as-signs-of-absent-ones-makes-foresight-and-deliberate-planning-possible"
+  },
+  {
+   "record": 12,
+   "name": "examining-facts-more-widely-and-in-finer-detail-changes-which-explanations-come-to-mind"
+  },
+  {
+   "record": 13,
+   "name": "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it"
+  },
+  {
+   "record": 14,
+   "name": "a-question-to-be-answered-steers-which-suggestions-a-thinker-tests-and-which-facts-are-sought"
+  },
+  {
+   "record": 15,
+   "name": "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal"
+  }
+ ]
+}

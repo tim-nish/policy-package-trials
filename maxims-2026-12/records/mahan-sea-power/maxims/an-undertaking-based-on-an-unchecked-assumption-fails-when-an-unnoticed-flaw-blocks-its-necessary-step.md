@@ -1,0 +1,3 @@
+# An undertaking based on an unchecked assumption fails when an unnoticed flaw blocks its necessary step
+
+When someone undertakes something because they assume that a thing it relies on has a certain property, and does not notice a flaw in that thing that rules the property out, the undertaking fails. The assumption is false, yet it still prompts the undertaking, because the flaw that would correct it goes unseen. The undertaking can succeed only through a step that needs the assumed property, and the flaw makes that step impossible. The effort is therefore spent without bringing about the result it was meant to produce.

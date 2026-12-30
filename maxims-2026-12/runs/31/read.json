@@ -1,0 +1,77 @@
+{
+ "run": "31",
+ "read": [
+  "a-general-claim-of-importance-stays-vague-until-particular-cases-show-the-precise-effect",
+  "a-government-aligned-with-its-people-s-natural-bent-best-advances-the-nation-s-growth",
+  "a-habit-trained-into-an-organization-outlasts-the-overthrow-of-the-leadership-that-ordered-it",
+  "a-leader-who-expects-skilled-initiative-from-unpractised-subordinates-is-likely-to-be-let-down",
+  "a-striking-likeness-between-two-things-makes-an-observer-overlook-the-differences-between-them",
+  "a-widely-accepted-opinion-that-nobody-tests-can-lead-capable-people-into-failure",
+  "an-outline-of-main-features-given-before-the-details-makes-a-complex-examination-clearer",
+  "growth-forced-by-a-government-withers-when-official-favor-ends-before-the-growth-takes-root",
+  "only-a-group-drilled-in-regular-movement-can-safely-depart-from-it-when-opportunity-arises",
+  "practices-from-obsolete-equipment-still-teach-principles-when-compared-by-essential-features-rather-than-details",
+  "principles-of-fighting-stay-valid-after-the-conditions-that-first-shaped-their-use-disappear",
+  "recruits-from-trades-with-similar-dangers-adapt-quickly-to-unfamiliar-and-demanding-work",
+  "specialists-who-ignore-a-neighbouring-field-overlook-causes-that-connect-the-two-fields",
+  "the-importance-of-one-cause-is-misjudged-when-the-related-causes-are-left-out"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "principles-of-fighting-stay-valid-after-the-conditions-that-first-shaped-their-use-disappear"
+  },
+  {
+   "record": 2,
+   "name": "a-habit-trained-into-an-organization-outlasts-the-overthrow-of-the-leadership-that-ordered-it"
+  },
+  {
+   "record": 3,
+   "name": "a-widely-accepted-opinion-that-nobody-tests-can-lead-capable-people-into-failure"
+  },
+  {
+   "record": 4,
+   "name": "a-general-claim-of-importance-stays-vague-until-particular-cases-show-the-precise-effect"
+  },
+  {
+   "record": 5,
+   "name": "specialists-who-ignore-a-neighbouring-field-overlook-causes-that-connect-the-two-fields"
+  },
+  {
+   "record": 6,
+   "name": "growth-forced-by-a-government-withers-when-official-favor-ends-before-the-growth-takes-root"
+  },
+  {
+   "record": 7,
+   "name": "recruits-from-trades-with-similar-dangers-adapt-quickly-to-unfamiliar-and-demanding-work"
+  },
+  {
+   "record": 8,
+   "name": "a-leader-who-expects-skilled-initiative-from-unpractised-subordinates-is-likely-to-be-let-down"
+  },
+  {
+   "record": 9,
+   "name": "a-government-aligned-with-its-people-s-natural-bent-best-advances-the-nation-s-growth"
+  },
+  {
+   "record": 10,
+   "name": "only-a-group-drilled-in-regular-movement-can-safely-depart-from-it-when-opportunity-arises"
+  },
+  {
+   "record": 11,
+   "name": "an-outline-of-main-features-given-before-the-details-makes-a-complex-examination-clearer"
+  },
+  {
+   "record": 12,
+   "name": "practices-from-obsolete-equipment-still-teach-principles-when-compared-by-essential-features-rather-than-details"
+  },
+  {
+   "record": 13,
+   "name": "the-importance-of-one-cause-is-misjudged-when-the-related-causes-are-left-out"
+  },
+  {
+   "record": 14,
+   "name": "a-striking-likeness-between-two-things-makes-an-observer-overlook-the-differences-between-them"
+  }
+ ]
+}

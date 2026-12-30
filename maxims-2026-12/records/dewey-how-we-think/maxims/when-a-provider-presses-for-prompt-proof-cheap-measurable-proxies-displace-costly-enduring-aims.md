@@ -1,0 +1,3 @@
+# When a provider presses for prompt proof, cheap measurable proxies displace costly enduring aims
+
+When someone whose support an effort depends on demands frequent, concrete evidence of progress, the person doing the work begins to judge success by whatever can be counted quickly. Effort then flows to the proxy, because raising it costs little and it fits the terms on which the provider already deals. The aim that matters most, being slow, expensive and hard to show in the short run, yields nothing presentable within the demand's horizon. So it is neglected, not by choice against it, but because every pressure in the arrangement rewards the count instead.

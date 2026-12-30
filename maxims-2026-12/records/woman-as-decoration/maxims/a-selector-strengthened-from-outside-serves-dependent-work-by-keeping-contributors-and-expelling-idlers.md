@@ -1,0 +1,3 @@
+# A selector strengthened from outside serves dependent work by keeping contributors and expelling idlers
+
+When some outside force or agent strengthens whatever decides who stays in a group, it supplies the very strength that a task depending on that group requires. The strength is needed because the task succeeds only through members' effort, and those who add nothing still draw on what the group shares and slacken its output. Removing them takes a firmness that a weak selector lacks. So the strengthened selector spends its new strength by holding onto those who work and casting out those who do not, and this is how it meets the demand the dependent task places on it.

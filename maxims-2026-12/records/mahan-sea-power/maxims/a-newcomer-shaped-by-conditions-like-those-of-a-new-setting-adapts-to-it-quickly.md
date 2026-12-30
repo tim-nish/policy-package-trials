@@ -1,0 +1,3 @@
+# A newcomer shaped by conditions like those of a new setting adapts to it quickly
+
+When a need is urgent and the usual means of meeting it is doubtful, something new to a setting can meet that need if it has long been shaped by conditions like those found there. What it must cope with in the new setting is what it has already adjusted to elsewhere, so the habits it formed before work there from the start. Little adjustment is left to make, and it becomes effective far sooner than its newness alone would suggest. Its fitness thus depends on how closely the old and new conditions match, not on whether it has met the setting before.

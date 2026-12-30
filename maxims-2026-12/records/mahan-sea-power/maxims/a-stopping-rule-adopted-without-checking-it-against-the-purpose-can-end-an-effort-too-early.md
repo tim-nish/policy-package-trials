@@ -1,0 +1,3 @@
+# A stopping rule adopted without checking it against the purpose can end an effort too early
+
+A stopping rule marks an end point that suited the conditions it was made for, and it carries that point unchanged into efforts where those conditions do not hold. Someone who follows it without asking whether it fits the present purpose lets the rule, rather than the state of the effort, decide when to stop. The effort can then end short of its goal even though ample means to reach it remain, because the rule takes no account of what is left or how near the goal is, and the one check that would have shown the mismatch was never made.

@@ -1,0 +1,3 @@
+# Skill built from pairing perceptions with outcomes over many cases cannot pass through description
+
+When someone learns to read a situation by pairing what they perceive with what followed, case after case, the result is a direct sensitivity rather than a set of stated rules. What they rely on is the whole weight of those pairings. Words, drawings and other records carry only the few features that can be named. So any description the holder offers leaves out what actually guides them, and a successor who receives only the description still lacks the skill until they build it through their own cases.

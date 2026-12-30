@@ -1,0 +1,3 @@
+# A better thing fares no better than its otherwise similar counterpart when an outside factor alone decides
+
+When two things differ in merit but are otherwise similarly provided, and something outside them both settles the outcome without merit having any bearing on it, the better one fares just as the worse one does. Merit brings an advantage only by making a difference to what decides the outcome, and here it makes none, so the advantage it would otherwise bring is lost. Since the two are alike in their other means, nothing else remains to set their results apart, and the same deciding factor brings both to the same end.

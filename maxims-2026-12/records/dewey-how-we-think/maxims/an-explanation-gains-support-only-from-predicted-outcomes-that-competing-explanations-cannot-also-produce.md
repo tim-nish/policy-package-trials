@@ -1,0 +1,3 @@
+# An explanation gains support only from predicted outcomes that competing explanations cannot also produce
+
+When rival explanations account equally well for what has already been observed, those observations cannot favor one over another. Evidence discriminates only where the explanations diverge, so support comes from an outcome one explanation foresees and its rivals cannot yield. Signs that any rival could produce just as readily add nothing, because their appearance was expected whichever explanation is true. Only an outcome that would be unlikely were the rivals correct shifts credence toward the explanation that forecast it.

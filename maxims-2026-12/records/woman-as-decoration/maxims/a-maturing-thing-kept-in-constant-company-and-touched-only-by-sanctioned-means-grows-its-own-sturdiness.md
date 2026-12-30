@@ -1,0 +1,3 @@
+# A maturing thing kept in constant company and touched only by sanctioned means grows its own sturdiness
+
+When something still forming stays continually beside one who tends it, it meets the ordinary demands of its growth steadily and in measures it can answer. When a separate authority lets nothing reach it that has not been cleared, nothing that would wound it or stand in for its own work can intervene. Under these two conditions, the strain it does bear is strain it can meet, so it strengthens at the very places that bear that strain. It comes to stand on its own resilience, sturdy enough that outside support can be withdrawn or its soundness put to the test.

@@ -1,0 +1,3 @@
+# A doer who steps back to observe gains knowledge but loses influence unless a channel carries their judgment
+
+When someone who normally takes part in a work gives up acting in order to observe it, they come to know the whole far better, because acting had confined their attention to their own share. But acting was also the means by which their judgment shaped the work, so the same step that frees their attention removes their influence. Unless something already in place carries their judgment to those still acting before the work is finished, they can only witness faults they would once have prevented. The knowledge is then paid for with influence, since both follow from the single act of stepping back.

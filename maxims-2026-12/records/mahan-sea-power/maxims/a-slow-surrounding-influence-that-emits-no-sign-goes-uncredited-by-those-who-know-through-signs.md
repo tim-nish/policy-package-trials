@@ -1,0 +1,3 @@
+# A slow, surrounding influence that emits no sign goes uncredited by those who know through signs
+
+When an influence works on its object slowly and from every side, it can transform that object thoroughly while sending out nothing of the kind an observer relies on. An observer who knows a situation only through one kind of sign can credit only what gives that sign, so the influence never enters the account from which causes are drawn. The change itself still becomes plain and calls for a cause, and the credit readily goes to whatever did give the sign, while the influence that did the work is left out.

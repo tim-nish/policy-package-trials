@@ -1,0 +1,3 @@
+# A performer whose inner support is unreliable is not made secure merely by leaning on outside help
+
+When something that performs well depends on a support within itself that it cannot fully trust, leaning on a separate helper does not by itself ensure that it will continue. The helper carries the load without mending the inner support, and because it is separate, its aid can fail or be cut off. At that moment the whole demand falls back on the same unsound support, which gives way, and the performer's excellence cannot save it because that excellence never supplied what the support was there to provide.

@@ -1,0 +1,3 @@
+# A shared practice that many hands keep altering drifts until it crosses the governing rule
+
+When many participants each make small changes to a practice they have only just taken up, each change is judged against the practice's current form, never against the rule that governs it. No one tracks how far the changes add up to, so the practice moves step by step while the rule's boundary stays fixed. The changes also tend to run one way, toward whatever is easier, more exciting or more provocative for the people making them. Rules are set to forbid exactly where that pull leads, so the accumulating drift eventually carries the practice across the boundary into a form the rule bans.

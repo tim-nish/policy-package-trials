@@ -1,0 +1,3 @@
+# Unexamined habits of whoever others depend on shape them more than deliberate direction does
+
+When one party depends on another, its own steady, unnoticed habits press on the dependents every time they act, while deliberate direction arrives only now and then and goes noticed. Because those habits are never examined, nothing corrects them, so their small push builds up into lasting form in the people who depend on that party. When that party also rewards only what matches an image it holds, its dependents learn to court its favor and stop answering to their own conditions. So what it never looks at in itself becomes the mold its dependents grow into, outweighing every intended command or barrier.

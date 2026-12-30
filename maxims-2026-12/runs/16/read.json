@@ -1,0 +1,92 @@
+{
+ "run": "16",
+ "read": [
+  "a-general-idea-grows-by-applying-one-experience-to-new-cases-not-by-subtracting-differences",
+  "a-puzzling-observation-becomes-understood-when-a-meaning-already-grasped-elsewhere-is-applied-to-it",
+  "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry",
+  "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short",
+  "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent",
+  "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal",
+  "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases",
+  "knowledge-kept-tied-to-one-particular-instance-cannot-grow-or-guide-judgment-of-new-cases",
+  "many-similar-observations-add-little-evidence-unless-the-observed-cases-differ-in-their-conditions",
+  "meanings-used-habitually-fuse-with-things-and-stop-calling-for-judgment-until-met-in-unusual-contexts",
+  "qualities-of-sense-and-feeling-are-learned-only-by-direct-experience-not-by-words",
+  "reasoning-can-make-an-idea-rich-and-plausible-yet-only-matching-observations-establish-its-validity",
+  "skill-built-from-handling-individual-cases-often-cannot-be-restated-as-explicit-transferable-rules",
+  "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence",
+  "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it",
+  "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully",
+  "what-an-object-is-to-a-perceiver-depends-on-the-absent-things-it-signifies"
+ ],
+ "records": [
+  {
+   "record": 1,
+   "name": "a-puzzling-observation-becomes-understood-when-a-meaning-already-grasped-elsewhere-is-applied-to-it"
+  },
+  {
+   "record": 2,
+   "name": "too-many-alternative-ideas-can-stall-a-decision-as-surely-as-too-few-impoverish-it"
+  },
+  {
+   "record": 3,
+   "name": "beliefs-resting-only-on-past-regularities-fail-when-experience-departs-from-familiar-precedent"
+  },
+  {
+   "record": 4,
+   "name": "many-similar-observations-add-little-evidence-unless-the-observed-cases-differ-in-their-conditions"
+  },
+  {
+   "record": 5,
+   "name": "the-most-conspicuous-details-of-a-situation-are-often-not-the-ones-that-serve-as-evidence"
+  },
+  {
+   "record": 6,
+   "name": "a-general-idea-grows-by-applying-one-experience-to-new-cases-not-by-subtracting-differences"
+  },
+  {
+   "record": 7,
+   "name": "skill-built-from-handling-individual-cases-often-cannot-be-restated-as-explicit-transferable-rules"
+  },
+  {
+   "record": 8,
+   "name": "tracing-the-full-consequences-of-a-guess-often-exposes-it-as-unfit-or-reshapes-it-usefully"
+  },
+  {
+   "record": 9,
+   "name": "accepting-a-plausible-idea-only-conditionally-turns-it-into-a-guide-for-further-inquiry"
+  },
+  {
+   "record": 10,
+   "name": "knowledge-kept-tied-to-one-particular-instance-cannot-grow-or-guide-judgment-of-new-cases"
+  },
+  {
+   "record": 11,
+   "name": "cases-built-on-purpose-under-varied-conditions-reveal-causes-that-waiting-for-cases-cannot-reveal"
+  },
+  {
+   "record": 12,
+   "name": "reasoning-can-make-an-idea-rich-and-plausible-yet-only-matching-observations-establish-its-validity"
+  },
+  {
+   "record": 13,
+   "name": "accepting-the-first-plausible-answer-ends-discomfort-but-cuts-good-thinking-short"
+  },
+  {
+   "record": 14,
+   "name": "meanings-used-habitually-fuse-with-things-and-stop-calling-for-judgment-until-met-in-unusual-contexts"
+  },
+  {
+   "record": 15,
+   "name": "comparison-centered-on-one-puzzling-case-clarifies-more-than-lining-up-many-equal-cases"
+  },
+  {
+   "record": 16,
+   "name": "qualities-of-sense-and-feeling-are-learned-only-by-direct-experience-not-by-words"
+  },
+  {
+   "record": 17,
+   "name": "what-an-object-is-to-a-perceiver-depends-on-the-absent-things-it-signifies"
+  }
+ ]
+}

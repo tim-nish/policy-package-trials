@@ -1,0 +1,3 @@
+# A newcomer serves a host best when their conditions match, whatever the newcomer's strength
+
+When something is joined to a host so that the two must work as one, what the joining yields depends on how well the newcomer's own requirements match the host's existing conditions. The newcomer's strength cannot make up for a mismatch, because a strong newcomer that does not match either fails to take hold or works against the host. For the same reason the match can be made from either side: a host can be built or adjusted until its conditions equal what the newcomer needs, and the newcomer then thrives there.

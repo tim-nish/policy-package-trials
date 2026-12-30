@@ -1,0 +1,3 @@
+# A resource one did not make serves reliably when true understanding, affinity and skilful direction meet
+
+When someone works with a resource they did not make, and they both understand it correctly and have an affinity with it, skilful direction of that resource brings a good result dependably. Correct understanding shows what the resource can and cannot do, and affinity places the one directing it on shared ground with it, so that its use is guided from within its own nature and not imposed from outside. Skilful direction then turns that shared ground into choices that draw on the resource's strengths and spare its weaknesses. Because the result rests on this union and not on chance, it holds each time the resource is put to use.

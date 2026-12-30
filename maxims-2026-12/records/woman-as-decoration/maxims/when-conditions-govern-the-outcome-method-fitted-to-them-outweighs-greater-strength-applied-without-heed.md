@@ -1,0 +1,3 @@
+# When conditions govern the outcome, method fitted to them outweighs greater strength applied without heed
+
+Wherever conditions act on every contender's effort, what decides the result is not the effort put in but what survives the conditions. Strength driven against the conditions is partly spent fighting them, while a method shaped to them loses little or nothing. A lesser effort that keeps its whole force can therefore overtake a greater one that the conditions wear down. Those who trust their strength are the ones most tempted not to study the conditions, so their advantage is the very thing that leads them to lose it.
