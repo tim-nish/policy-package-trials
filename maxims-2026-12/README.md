@@ -76,7 +76,7 @@ the passage whole.
 | `records/<package>/lessons/`, `records/<package>/maxims/` | every record that some run read whole, as the command printed it: 95 lessons and 167 maxims |
 | [`counts.md`](counts.md) | all numbers of the report |
 | [`count.py`](count.py) | the program that writes `counts.md` from the files above |
-| [`figures/`](figures/) | the report's figures as images: three charts drawn from the numbers in `counts.md` (`reflected-by-package`, `reflected-by-case`, `read-and-reflected`), the diagram of one run (`one-run`), and one lesson beside its maxim (`lesson-and-maxim`); `figures/ja/` holds the three charts with Japanese labels |
+| [`figures/`](figures/) | the report's figures as images: three charts drawn from the numbers in `counts.md` (`reflected-by-package`, `reflected-by-case`, `read-and-reflected`), the diagram of one run (`one-run`), and one lesson beside its maxim (`lesson-and-maxim`); `figures/ja/` holds the same five images in Japanese |
 | [`extra-session.md`](extra-session.md) | one session run after the trial and quoted in the report; it is in none of the counts |
 
 ## From a number to its source
